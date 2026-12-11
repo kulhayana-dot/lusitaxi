@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lusitaxi.com.ua/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lusitaxi.com.ua/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/"/>
+  </url>
 </urlset>

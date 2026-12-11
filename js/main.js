@@ -36,7 +36,7 @@
   function setMenu(open) {
     document.body.classList.toggle("menu-open", open);
     burger.setAttribute("aria-expanded", String(open));
-    burger.setAttribute("aria-label", open ? "Закрити меню" : "Відкрити меню");
+    var ru = document.documentElement.lang === "ru"; burger.setAttribute("aria-label", open ? (ru ? "Закрыть меню" : "Закрити меню") : (ru ? "Открыть меню" : "Відкрити меню"));
   }
   burger.addEventListener("click", function () { setMenu(!document.body.classList.contains("menu-open")); });
   nav.addEventListener("click", function (e) { if (e.target.tagName === "A") setMenu(false); });
