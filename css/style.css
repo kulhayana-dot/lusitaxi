@@ -350,3 +350,17 @@ ul,ol{margin:0;padding:0;list-style:none}
 .social a{border-radius:4px}
 .faq summary::after{border-radius:4px}
 @media (prefers-reduced-motion:reduce){.btn,.header__phone,.burger{transition:none}}
+
+/* ---------- послуги: однакові картки з однаковими іконками ---------- */
+.svc__ic{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--b);border-radius:8px;background:var(--y);color:var(--b)}
+.svc__ic svg{width:26px;height:26px}
+.svc--accent{background:var(--w)}
+
+/* ---------- для компаній без фото: перелік у дві колонки ---------- */
+@media (min-width:1024px){
+  .corp{grid-template-columns:1fr}
+  .corp__text{display:grid;grid-template-columns:1fr 1fr;column-gap:80px;align-items:start}
+  .corp__text > .eyebrow,.corp__text > h2,.corp__text > .lead{grid-column:1}
+  .corp__list{grid-column:2;grid-row:1 / span 4;margin-top:0}
+  .corp__text > .cta{grid-column:1}
+}
