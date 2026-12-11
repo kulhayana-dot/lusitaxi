@@ -364,3 +364,8 @@ ul,ol{margin:0;padding:0;list-style:none}
   .corp__list{grid-column:2;grid-row:1 / span 4;margin-top:0}
   .corp__text > .cta{grid-column:1}
 }
+@media (min-width:1024px){
+  .corp .cta{flex-wrap:nowrap;gap:10px}
+  .corp .cta .btn{padding:0 18px}
+  .corp .cta .btn--big{padding:0 22px;font-size:17px}
+}
