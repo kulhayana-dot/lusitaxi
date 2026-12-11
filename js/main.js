@@ -92,7 +92,7 @@
 
   /* ---------- Поява блоків ---------- */
   if (!reduce && "IntersectionObserver" in window) {
-    var groups = [".sec__head", ".story__text", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
+    var groups = [".sec__head", ".story__text", ".reviews__text", ".reviews__cta", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
     var io = new IntersectionObserver(function (en) {
       en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("is-in"); io.unobserve(x.target); } });
     }, { rootMargin: "0px 0px -10% 0px" });
