@@ -4,7 +4,7 @@
 window.SITE = {
   /* ---- Аналітика. Впишіть ID, коли отримаєте. Більше нічого міняти не треба. ---- */
   analytics: {
-    GA4_ID: "",          // напр. "G-XXXXXXXXXX"
+    GA4_ID: "G-Z94MPQ641G",        // напр. "G-XXXXXXXXXX"
     ADS_ID: "",          // напр. "AW-123456789"
     ADS_LABELS: {        // мітки конверсій Google Ads
       call: "",
