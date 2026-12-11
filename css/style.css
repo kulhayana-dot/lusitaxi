@@ -97,8 +97,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- перший екран ---------- */
 .hero{padding:24px 0 0}
 .hero__grid{display:grid;gap:28px}
-.hero__photo{aspect-ratio:1/1;order:-1;border:2px solid var(--b)}
-.hero__photo img{object-position:50% 22%}
+.hero__photo{aspect-ratio:1000/1487;order:-1;border:2px solid var(--b)}
+.hero__photo img{object-position:50% 50%}
 .hero__badge{position:absolute;left:14px;bottom:14px;z-index:2;background:var(--w);border:2px solid var(--b);border-radius:12px;padding:8px 14px;display:flex;flex-direction:column;line-height:1.25}
 .hero__badge b{font-size:18px}
 .hero__badge span{font-size:13px;font-weight:600}
@@ -278,3 +278,75 @@ ul,ol{margin:0;padding:0;list-style:none}
 .follow__links{display:flex;flex-wrap:wrap;gap:12px}
 .follow__links .btn{flex:1 1 0}
 @media (min-width:700px){.follow__links .btn{flex:0 0 auto}}
+
+/* =========================================================
+   ДІЛОВИЙ СТИЛЬ v2: без шашок, логотип із силуетом даху,
+   прямокутні кнопки з легкою тінню, дорога з контуром авто
+   ========================================================= */
+.checker{display:none}
+.eyebrow::before{width:24px;height:4px;background:var(--b);border:0;border-radius:2px}
+.eyebrow--y::before{background:var(--y)}
+
+/* логотип */
+.logo{flex-direction:column;align-items:flex-start;gap:0;line-height:1}
+.logo__roof{width:112px;height:23px;margin-bottom:-4px;color:var(--b)}
+.logo__word{font-size:23px;letter-spacing:-.035em}
+.logo__word b{padding:0 5px;border-radius:4px;margin-left:2px}
+.logo--w .logo__roof{color:var(--w)}
+
+/* кнопки: прямокутні, легка тінь, «втискаються» при натисканні */
+.btn{border-radius:6px;box-shadow:3px 3px 0 var(--b);transition:transform .15s ease,box-shadow .15s ease,background .2s,color .2s}
+.btn:hover,.btn--yellow:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--b)}
+.btn:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--b)}
+.btn--line:hover{background:var(--b);color:var(--w)}
+.sec--dark .btn,.final .btn{box-shadow:3px 3px 0 var(--y)}
+.sec--dark .btn:hover,.final .btn:hover{box-shadow:2px 2px 0 var(--y)}
+.header__phone{border-radius:6px;box-shadow:2px 2px 0 var(--b)}
+.header__phone:hover{box-shadow:1px 1px 0 var(--b)}
+.burger,.social a,.dock a{border-radius:6px}
+.faq summary::after{border-radius:6px}
+.svc,.board{border-radius:10px}
+
+/* смуга-розмітка замість шашок над чорними блоками */
+.lane{position:absolute;left:0;right:0;top:0;height:12px;background:var(--b) repeating-linear-gradient(90deg,var(--y) 0 36px,transparent 36px 64px) 0 50%/100% 2px no-repeat;border-bottom:1px solid var(--w)}
+.sec--dark,.final{position:relative}
+
+/* дорога внизу першого екрана */
+.road{position:relative;height:64px;margin-top:56px;background:var(--b);overflow:visible}
+.road::before{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;background:repeating-linear-gradient(90deg,var(--y) 0 44px,transparent 44px 80px)}
+.road__car{position:absolute;bottom:22px;right:8%;width:min(46vw,250px);height:auto;animation:park 2.6s cubic-bezier(.2,.7,.2,1) .4s both}
+@keyframes park{from{transform:translateX(-110vw)}to{transform:none}}
+.trip{margin-bottom:0}
+@media (min-width:1024px){.road{height:72px;margin-top:72px}.road__car{width:280px;right:10%}}
+@media (prefers-reduced-motion:reduce){.road__car{animation:none}}
+
+/* ---------- лінія маршруту з силуетом авто (замість дороги) ---------- */
+.road{display:none}
+.trip{padding:58px 0 30px}
+.trip__road{height:2px;background:var(--b)}
+.trip__road i{height:4px;margin-top:-2px;border:0;border-radius:2px;background:var(--y);transform:scaleX(var(--p))}
+.trip__car{position:absolute;bottom:-3px;left:calc(var(--p) * 100%);width:84px;height:auto;transform:translateX(calc(var(--p) * -100%));transition:left .12s linear,transform .12s linear}
+.trip__road em{bottom:auto;top:14px}
+@media (min-width:700px){.trip{padding:64px 0 46px}.trip__car{width:120px}}
+@media (max-width:699px){
+  .trip{grid-template-columns:1fr 1fr;padding:22px 0 26px;row-gap:0}
+  .trip__end--b{justify-self:end}
+  .trip__road{grid-column:1/-1;grid-row:2;margin-top:52px}
+}
+
+/* ---------- кнопки: варіант 2 «Прямокутні з тінню» ---------- */
+.btn{border-radius:4px;border-width:3px;box-shadow:5px 5px 0 var(--b);transition:transform .15s,box-shadow .15s,background .2s,color .2s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--b)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--b)}
+.btn--yellow,.final .btn--yellow{border-color:var(--b)}
+.btn--line:hover{background:var(--b);color:var(--w)}
+.btn--line-w,.sec--dark .btn,.final .btn{box-shadow:5px 5px 0 var(--w)}
+.btn--line-w:hover,.sec--dark .btn:hover,.final .btn:hover{box-shadow:3px 3px 0 var(--w)}
+.btn--line-w:active,.sec--dark .btn:active,.final .btn:active{box-shadow:0 0 0 var(--w)}
+.sec--dark .btn--yellow,.final .btn--yellow{border-color:var(--w)}
+.header__phone,.burger{border-radius:4px;border-width:3px;box-shadow:3px 3px 0 var(--b);transition:transform .15s,box-shadow .15s}
+.header__phone:active,.burger:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--b)}
+.dock a{border-radius:4px}
+.social a{border-radius:4px}
+.faq summary::after{border-radius:4px}
+@media (prefers-reduced-motion:reduce){.btn,.header__phone,.burger{transition:none}}
