@@ -89,6 +89,7 @@
       <a href="#kompaniyam">Для компаний</a>
       <a href="#vidhuky">Отзывы</a>
       <a href="#pytannia">Вопросы</a>
+      <a href="#zaiavka">Заявка</a>
     </nav>
     <a class="lang" href="../" hreflang="uk" lang="uk" aria-label="Українська версія">UA</a>
     <a class="header__phone" href="tel:+380938425363" data-track="call" aria-label="Позвонить: 093 842 53 63">
@@ -111,6 +112,7 @@
         <a class="btn btn--line" href="viber://chat?number=%2B380938425363" data-track="viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
         <a class="btn btn--line" href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram"><svg aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
       </div>
+      <a class="link hero__form" href="#zaiavka">Или оставьте заявку онлайн<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <ul class="facts">
         <li><b>Вся Украина</b><span>из Киева, Львова или другого города, хоть в&nbsp;Буковель</span></li>
         <li><b>Цена сразу</b><span>фиксированная, в дороге не меняется</span></li>
@@ -214,6 +216,47 @@
       <li><span class="steps__dot">2</span><b>Узнайте цену сразу</b><p>Цену называем во время разговора. В дороге она не изменится.</p></li>
       <li><span class="steps__dot">3</span><b>Накануне: данные водителя и машины</b><p>Имя водителя, марка, цвет и номер машины. Водитель приедет за 10–15 минут до выезда.</p></li>
     </ol>
+  </div>
+</section>
+
+<!-- ============ ЗАЯВКА ОНЛАЙН ============ -->
+<section class="sec sec--rule" id="zaiavka">
+  <div class="wrap order">
+    <div class="order__text">
+      <p class="eyebrow">Заявка онлайн</p>
+      <h2>Рассчитать поездку</h2>
+      <p class="lead">Напишите, откуда и куда едете. Мы перезвоним или напишем вам и назовём цену.</p>
+      <ul class="order__list">
+        <li>Цену называем сразу, в дороге она не меняется</li>
+        <li>Бронируйте лучше за день до поездки</li>
+        <li>Срочно? Звоните: <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a></li>
+      </ul>
+    </div>
+    <form class="order__form" id="order-form" novalidate>
+      <div class="f-row">
+        <label class="f"><span>Откуда *</span><input name="from" required autocomplete="address-level2" placeholder="Напр., Львов"></label>
+        <label class="f"><span>Куда *</span><input name="to" required placeholder="Напр., Киев"></label>
+      </div>
+      <div class="f-row">
+        <label class="f"><span>Дата и время</span><input name="when" type="datetime-local"></label>
+        <label class="f"><span>Пассажиров</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
+      </div>
+      <div class="f-row">
+        <label class="f"><span>Ваше имя</span><input name="name" autocomplete="given-name"></label>
+        <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
+      </div>
+      <fieldset class="f f--radio">
+        <legend>Как с вами связаться</legend>
+        <label><input type="radio" name="contact" value="Дзвінок" checked><span>Звонок</span></label>
+        <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
+        <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
+      </fieldset>
+      <label class="f"><span>Комментарий</span><textarea name="comment" rows="2" placeholder="Багаж, детское кресло, животное, остановки…"></textarea></label>
+      <label class="f-hp" aria-hidden="true">Не заполняйте<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn btn--yellow btn--big order__btn" type="submit">Отправить заявку</button>
+      <p class="order__msg" role="status" aria-live="polite"></p>
+      <p class="order__note">Нажимая кнопку, вы соглашаетесь, что мы свяжемся с вами по поводу поездки.</p>
+    </form>
   </div>
 </section>
 

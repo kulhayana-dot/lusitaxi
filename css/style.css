@@ -376,3 +376,128 @@ ul,ol{margin:0;padding:0;list-style:none}
 .lang+.header__phone{margin-left:0}
 .footer__lang{margin-top:10px;font-size:14px;opacity:.85}
 .footer__lang a{color:inherit}
+
+/* ---------- Заявка онлайн ---------- */
+.hero__form{margin-top:18px}
+.order{display:grid;gap:36px}
+.order__list{margin-top:24px;display:grid;gap:12px}
+.order__list li{position:relative;padding-left:30px;font-weight:600}
+.order__list li::before{content:"";position:absolute;left:0;top:.45em;width:16px;height:10px;border-left:3px solid var(--b);border-bottom:3px solid var(--b);transform:rotate(-45deg)}
+.order__list a{font-weight:800}
+.order__form{background:var(--w);border:3px solid var(--b);border-radius:8px;box-shadow:8px 8px 0 var(--y),8px 8px 0 3px var(--b);padding:22px;display:grid;gap:16px}
+.f-row{display:grid;gap:16px}
+.f{display:grid;gap:6px;margin:0;min-width:0}
+.f>span,.f legend{font-size:14px;font-weight:800}
+.f input,.f select,.f textarea{width:100%;min-height:52px;padding:12px 14px;border:2px solid var(--b);border-radius:4px;background:var(--w);color:var(--b);font:600 17px/1.3 var(--font);-webkit-appearance:none;appearance:none}
+.f textarea{min-height:76px;resize:vertical}
+.f select{background:var(--w) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23000' stroke-width='2.5'/%3E%3C/svg%3E") right 12px center/20px no-repeat;padding-right:40px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;box-shadow:0 0 0 4px var(--y);border-color:var(--b)}
+.f input[aria-invalid="true"]{border-color:#000;background:#FFF8C4}
+.f--radio{border:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.f--radio legend{margin-bottom:6px;padding:0;width:100%}
+.f--radio label{cursor:pointer}
+.f--radio input{position:absolute;opacity:0;pointer-events:none}
+.f--radio span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--b);border-radius:4px;font-weight:700}
+.f--radio input:checked+span{background:var(--b);color:var(--w)}
+.f--radio input:focus-visible+span{box-shadow:0 0 0 4px var(--y)}
+.f-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.order__btn{width:100%;margin-top:4px}
+.order__btn[disabled]{opacity:.6;pointer-events:none}
+.order__msg{font-weight:800;min-height:0}
+.order__msg:empty{display:none}
+.order__msg.is-ok{background:var(--y);border:2px solid var(--b);border-radius:4px;padding:14px}
+.order__msg.is-err{border:2px solid var(--b);border-radius:4px;padding:14px}
+.order__note{font-size:13px;opacity:.75}
+@media (min-width:700px){.f-row{grid-template-columns:1fr 1fr}.order__form{padding:30px}}
+@media (min-width:1024px){.order{grid-template-columns:5fr 6fr;gap:70px;align-items:start}.order__text{position:sticky;top:110px}}
+
+/* ---------- Перший екран, варіант B: напрямки ---------- */
+.hero--b{padding:28px 0 56px}
+.hero--b h1{font-size:clamp(36px,8.4vw,68px)}
+.hero__top{display:grid;gap:22px}
+.hero--b .lead{margin-top:14px}
+.hero__act{display:grid;gap:12px}
+.hero__act .btn{width:100%}
+.hero__alt{font-size:15px;font-weight:700;text-align:center}
+.hero__alt a{font-weight:800}
+.routes{margin-top:34px}
+.routes .eyebrow{margin-bottom:14px}
+.routes__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.route{display:flex;flex-direction:column;gap:2px;height:100%;padding:12px;border:2px solid var(--b);border-radius:6px;background:var(--w);text-decoration:none;transition:transform .15s,box-shadow .15s}
+.route:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--b)}
+.route span{font-size:13px;font-weight:600}
+.route b{font-size:18px;letter-spacing:-.02em;line-height:1.2}
+.route em{font-style:normal;font-size:14px;font-weight:800;margin-top:6px;align-self:flex-start;background:var(--y);padding:1px 6px;border-radius:3px}
+.routes__note{margin-top:16px;font-size:15px;font-weight:700;max-width:52em}
+@media (min-width:700px){.routes__grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.route{padding:16px}.route b{font-size:21px}}
+@media (min-width:1024px){
+  .hero--b{padding:64px 0 72px}
+  .hero__top{grid-template-columns:7fr 5fr;gap:64px;align-items:end}
+  .routes{margin-top:44px}
+}
+
+/* ---------- Калькулятор у формі ---------- */
+.trip-type{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--b);border-radius:4px;overflow:hidden}
+.trip-type label{cursor:pointer}
+.trip-type input{position:absolute;opacity:0;pointer-events:none}
+.trip-type span{display:grid;place-items:center;min-height:46px;font-weight:700}
+.trip-type input:checked+span{background:var(--b);color:var(--w)}
+.trip-type input:focus-visible+span{box-shadow:inset 0 0 0 4px var(--y)}
+.estimate{display:grid;gap:2px;background:var(--y);border:2px solid var(--b);border-radius:4px;padding:12px 14px}
+.estimate[hidden]{display:none}
+.estimate__km{font-size:13px;font-weight:700}
+.estimate__sum{font-size:26px;letter-spacing:-.02em}
+.estimate__note{font-size:13px;font-weight:600}
+
+/* ---------- Сторінка «Водіям» ---------- */
+.partner-hero{position:relative;overflow:hidden;background:#000;color:var(--w);min-height:calc(100svh - 70px);display:flex;align-items:flex-end}
+.partner-hero__bg{position:absolute;inset:0}
+.partner-hero__bg img{width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.partner-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.88) 100%)}
+.partner-hero__in{position:relative;z-index:1;padding-top:120px;padding-bottom:40px}
+.partner-hero h1{font-size:clamp(40px,9vw,76px);color:var(--w);max-width:11em}
+.partner-hero .lead{margin:16px 0 26px;max-width:32em;color:#f2f2f2}
+.partner-hero .btn--yellow{border-color:var(--w);box-shadow:5px 5px 0 var(--w)}
+@media (min-width:1024px){
+  .partner-hero{min-height:min(760px,calc(100vh - 76px));align-items:center}
+  .partner-hero::after{background:linear-gradient(90deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.6) 38%,rgba(0,0,0,.05) 70%)}
+  .partner-hero__in{padding-top:60px;padding-bottom:60px;width:100%}
+  .partner-hero__bg img{object-position:50% 50%}
+}
+.route small{font-size:12px;font-weight:600;margin-top:4px;opacity:.8}
+
+/* ---------- Рейтинг і відгуки ---------- */
+.rating{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:16px;padding:8px 12px;border:2px solid var(--b);border-radius:6px;background:var(--w);text-decoration:none;font-size:14px;font-weight:700}
+.rating b{font-size:20px;font-weight:800}
+.stars{color:#E6A800;letter-spacing:1px;font-size:18px;line-height:1}
+.rating--hero{margin-top:18px}
+.reviews__list{display:grid;gap:14px}
+.review{border:2px solid var(--b);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--w)}
+.review__top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.review__route{font-size:13px;font-weight:800;background:var(--y);padding:2px 8px;border-radius:3px}
+.review blockquote{margin:0;font-size:16px;line-height:1.5}
+.review__name{font-weight:800;font-size:15px}
+.reviews__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media (min-width:700px){.reviews__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.reviews__list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.reviews__cta{flex-direction:row}
+.reviews__cta .btn{width:auto;flex:1 1 220px}
+@media (min-width:700px){.reviews__cta .btn{flex:0 0 auto}}
+
+/* ---------- Сторінки напрямків ---------- */
+.crumbs{font-size:13px;font-weight:600;margin-bottom:18px}
+.crumbs a{color:inherit}
+.price-card{border:3px solid var(--b);border-radius:8px;box-shadow:8px 8px 0 var(--y),8px 8px 0 3px var(--b);padding:20px;display:grid;gap:10px;background:var(--w)}
+.price-card__lbl{font-size:14px;font-weight:700}
+.price-card__sum{font-size:clamp(34px,7vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1}
+.price-card__sub{font-size:14px;font-weight:600}
+.price-card__facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--b);border-bottom:2px solid var(--b);margin:6px 0}
+.price-card__facts li{padding:10px 8px 10px 0;display:flex;flex-direction:column;gap:2px}
+.price-card__facts li+li{padding-left:10px;border-left:2px solid var(--b)}
+.price-card__facts b{font-size:15px}
+.price-card__facts span{font-size:12px;font-weight:600}
+.price-card .btn{width:100%}
+.route-hero .hero__top{align-items:start}
+.routes--more{margin-top:0}
+.footer__routes{padding-top:18px;font-size:13px;opacity:.85;line-height:1.7}
+.footer__routes a{color:inherit}

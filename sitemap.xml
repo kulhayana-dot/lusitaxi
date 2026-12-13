@@ -10,4 +10,43 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/"/>
   </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-dnipro/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-kharkiv/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-lviv/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-odesa/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-vinnytsia/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-bukovel/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-ivano-frankivsk/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-kyiv/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-shehyni/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-ternopil/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-truskavets/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-uzhhorod/</loc>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/vodiyam/</loc>
+  </url>
 </urlset>

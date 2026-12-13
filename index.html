@@ -102,11 +102,12 @@
       <span class="logo__word">Люсі <b>Таксі</b></span>
     </a>
     <nav class="nav" id="nav" aria-label="Основне меню">
+      <a href="#napryamky">Напрямки</a>
+      <a href="#zaiavka">Заявка</a>
       <a href="#pro-nas">Про нас</a>
-      <a href="#posluhy">Послуги</a>
       <a href="#kompaniyam">Для компаній</a>
-      <a href="#vidhuky">Відгуки</a>
       <a href="#pytannia">Питання</a>
+      <a href="vodiyam/">Водіям</a>
     </nav>
     <a class="lang" href="ru/" hreflang="ru" lang="ru" aria-label="Версия на русском языке">RU</a>
     <a class="header__phone" href="tel:+380938425363" data-track="call" aria-label="Подзвонити: 093 842 53 63">
@@ -119,42 +120,130 @@
 <main id="main">
 
 <!-- ============ ПЕРШИЙ ЕКРАН ============ -->
-<section class="hero">
-  <div class="wrap hero__grid">
-    <div class="hero__text">
-      <p class="eyebrow">Ділові та міжміські поїздки за попереднім замовленням</p>
-      <h1>Люсі Таксі — комфортні поїздки по&nbsp;всій Україні</h1>
-      <p class="lead">Кілька комфортних авто з&nbsp;водіями, яких Люсі знає особисто. Ви називаєте місто й дату, ми одразу кажемо ціну, і в дорозі вона не змінюється.</p>
-      <div class="cta">
-        <a class="btn btn--yellow btn--big" href="tel:+380938425363" data-track="call"><svg aria-hidden="true"><use href="#i-phone"/></svg>Подзвонити</a>
-        <a class="btn btn--line" href="viber://chat?number=%2B380938425363" data-track="viber"><svg aria-hidden="true"><use href="#i-viber"/></svg>Viber</a>
-        <a class="btn btn--line" href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram"><svg aria-hidden="true"><use href="#i-telegram"/></svg>Telegram</a>
-      </div>
-      <ul class="facts">
-        <li><b>Вся Україна</b><span>з Києва, Львова чи іншого міста, хоч у&nbsp;Буковель</span></li>
-        <li><b>Ціна одразу</b><span>фіксована, у дорозі не змінюється</span></li>
-        <li><b>Оплата на рахунок</b><span>рахунок і акт для компаній</span></li>
-        <li><b>Перевірені авто й водії</b><span>за стандартами Люсі</span></li>
-      </ul>
-    </div>
-
-    <figure class="hero__photo photo">
-      <div class="parallax" data-parallax="0.08">
-        <img src="img/lusi-hero.webp" srcset="img/lusi-hero-600.webp 600w, img/lusi-hero.webp 1000w" sizes="(min-width:1024px) 520px, calc(100vw - 40px)" alt="Люсі, засновниця Люсі Таксі, у діловому костюмі біля сріблястого авто сервісу" width="1000" height="1487" fetchpriority="high" decoding="async">
-      </div>
-      <figcaption class="hero__badge"><b>Люсі</b><span>засновниця сервісу</span></figcaption>
-    </figure>
-  </div>
-
-  <!-- Лінія маршруту: прокладається, коли гортаєте сторінку -->
+<section class="hero hero--b">
   <div class="wrap">
-    <div class="trip" data-draw role="img" aria-label="Від вашої адреси туди, куди скажете, у будь-яке місто України">
-      <span class="trip__end" data-at="0" aria-hidden="true">Ваша адреса</span>
-      <span class="trip__road" aria-hidden="true"><i></i><svg class="trip__car" viewBox="0 0 240 84"><path d="M8 62c-2-8 2-14 12-16l42-6c16-14 36-22 62-23h38c22 1 38 11 52 23l14 4c8 2 10 8 10 14v4c0 2-2 4-4 4h-22a20 20 0 0 0-40 0H78a20 20 0 0 0-40 0H12c-3 0-4-2-4-4z" fill="#000"/><path d="M70 40c14-11 30-17 52-18h18v18zM146 22h14c18 1 32 8 44 18h-58z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M227 46l10 3-1 3-10-2z" fill="#FCED4F"/><circle cx="58" cy="66" r="15" fill="#000"/><circle cx="58" cy="66" r="8" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="192" cy="66" r="15" fill="#000"/><circle cx="192" cy="66" r="8" fill="none" stroke="#fff" stroke-width="1.6"/></svg><em>будь-яке місто України</em></span>
-      <span class="trip__end trip__end--b" data-at="1" aria-hidden="true">Куди скажете</span>
+    <div class="hero__top">
+      <div class="hero__text">
+        <h1>Таксі між містами України</h1>
+        <p class="lead">Будь-яке місто, будь-яка відстань. Комфортні авто й перевірені водії.</p>
+        <a class="rating rating--hero" href="#vidhuky"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>11 відгуків на Google Картах</span></a>
+      </div>
+      <div class="hero__act">
+        <a class="btn btn--yellow btn--big" href="#zaiavka">Дізнатися ціну поїздки</a>
+        <p class="hero__alt">або дзвоніть <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a> · <a href="viber://chat?number=%2B380938425363" data-track="viber">Viber</a> · <a href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram">Telegram</a></p>
+      </div>
+    </div>
+    <div class="routes" id="napryamky">
+      <p class="eyebrow">Популярні напрямки</p>
+      <ul class="routes__grid">
+        <li><a class="route" href="#zaiavka" data-from="Львів" data-to="Київ"><span>Львів →</span><b>Київ</b><em>≈ 21 600 грн</em><small>540 км · 6–7 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Київ" data-to="Львів"><span>Київ →</span><b>Львів</b><em>≈ 21 600 грн</em><small>540 км · 6–7 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львів" data-to="Буковель"><span>Львів →</span><b>Буковель</b><em>≈ 10 000 грн</em><small>250 км · ≈ 4 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львів" data-to="Трускавець"><span>Львів →</span><b>Трускавець</b><em>≈ 3 800 грн</em><small>95 км · ≈ 1,5 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Київ" data-to="Дніпро"><span>Київ →</span><b>Дніпро</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Київ" data-to="Харків"><span>Київ →</span><b>Харків</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львів" data-to="Ужгород"><span>Львів →</span><b>Ужгород</b><em>≈ 10 600 грн</em><small>265 км · 4–5 год</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львів" data-to="Шегині"><span>Львів →</span><b>Кордон (Шегині)</b><em>≈ 3 200 грн</em><small>80 км · ≈ 1,5 год</small></a></li>
+      </ul>
+      <p class="routes__note">Ціна за авто до 4 пасажирів, комфорт і бізнес-клас. В один бік — 40&nbsp;грн/км, повернення авто не рахуємо. Туди й назад — 25&nbsp;грн/км. Іншого міста немає? Веземо куди скажете.</p>
     </div>
   </div>
 </section>
+
+<!-- ============ ЧОМУ ЛЮСІ ТАКСІ ============ -->
+<section class="sec sec--yellow" id="chomu">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">Чому Люсі Таксі</p>
+      <h2>Комфорт і бізнес-клас для поїздок між містами</h2>
+    </div>
+    <ol class="perks">
+      <li><b>Платите лише в один бік</b><p>Повернення авто назад не рахуємо. Туди й назад з вами — 25 грн/км за весь шлях.</p></li>
+      <li><b>Ціна за авто, не за людину</b><p>До 4 пасажирів за ту саму ціну. Називаємо її до поїздки.</p></li>
+      <li><b>Водії, яких Люсі знає особисто</b><p>Кожного водія й авто сервісу Люсі перевіряє сама.</p></li>
+      <li><b>Від дверей до дверей</b><p>Забираємо з вашої адреси, без вокзалів і пересадок.</p></li>
+      <li><b>Цілодобово, і в комендантську годину</b><p>Приймаємо замовлення й виїжджаємо в будь-який час доби.</p></li>
+      <li><b>Зупинки, коли попросите</b><p>Заправка, кава чи перепочинок у дорозі. Подача за 10–15 хвилин до виїзду.</p></li>
+      <li><b>Тихий чистий салон</b><p>Зарядки для телефону, у салоні не курять. Музику й температуру обираєте ви.</p></li>
+      <li><b>Оплата на рахунок</b><p>Рахунок і акт для компаній.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ВІДГУКИ ============ -->
+<section class="sec sec--rule" id="vidhuky">
+  <div class="wrap">
+    <div class="sec__head reviews__head">
+      <p class="eyebrow">Відгуки</p>
+      <h2>Що кажуть клієнти</h2>
+      <a class="rating" href="https://g.page/r/CXTeHo5c9uVREBE" target="_blank" rel="noopener" data-track="reviews_read"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>11 відгуків на Google Картах</span></a>
+    </div>
+    <ul class="reviews__list">
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span><span class="review__route">Київ → Одеса</span></div><blockquote>Хотел оставить отзыв очень хорошее отношение к клиентам музыка умение езды наша дорога была с Киева до Одессы Люси это звать водителя который нас вёз очень приятный и очень профессиональный водитель рекомендую</blockquote><p class="review__name">Евгений Плохих</p></li>
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span></div><blockquote>Класна і радісна таксист-фея! І напоїла, і пригостила, і довезла і навіть почекала! Дякую за душевну поїздку «все включено» :))</blockquote><p class="review__name">Ирина Кузюк</p></li>
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span></div><blockquote>Вайб. Перш за все зручно, затишно. Сервіс на найвищому рівні</blockquote><p class="review__name">Вова Казмірчук</p></li>
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span></div><blockquote>Дуже була комфортна поїздка. Дуже позитивна водійка, атмосфера супер. Всім раджу Люсі таксі.</blockquote><p class="review__name">Катя Саркисян</p></li>
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span></div><blockquote>Чудове комфортне авто. Водій дуже комунікабельна та приємна панянка</blockquote><p class="review__name">Vovka Frost</p></li>
+      <li class="review"><div class="review__top"><span class="stars" aria-hidden="true">★★★★★</span></div><blockquote>супер поїзда, Люсі чудова водійка і людина ❤️❤️</blockquote><p class="review__name">Таня Левусь</p></li>
+    </ul>
+    <div class="reviews__cta">
+      <a class="btn btn--line" href="https://g.page/r/CXTeHo5c9uVREBE" target="_blank" rel="noopener" data-track="reviews_read"><svg aria-hidden="true"><use href="#i-pin"/></svg>Усі відгуки</a>
+      <a class="btn btn--line" href="https://g.page/r/CXTeHo5c9uVREBE/review" target="_blank" rel="noopener" data-track="reviews_write"><svg aria-hidden="true"><use href="#i-star"/></svg>Залишити відгук</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЗАЯВКА ОНЛАЙН ============ -->
+<section class="sec sec--rule" id="zaiavka">
+  <div class="wrap order">
+    <div class="order__text">
+      <p class="eyebrow">Заявка онлайн</p>
+      <h2>Розрахувати поїздку</h2>
+      <p class="lead">Напишіть, звідки й куди їдете. Ми передзвонимо або напишемо вам і назвемо ціну.</p>
+      <ul class="order__list">
+        <li>Ціну називаємо одразу, у дорозі вона не змінюється</li>
+        <li>Бронюйте краще за день до поїздки</li>
+        <li>Терміново? Дзвоніть: <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a></li>
+      </ul>
+    </div>
+    <form class="order__form" id="order-form" novalidate>
+      <div class="f-row">
+        <label class="f"><span>Звідки *</span><input name="from" required list="cities" autocomplete="off" placeholder="Напр., Львів"></label>
+        <label class="f"><span>Куди *</span><input name="to" required list="cities" autocomplete="off" placeholder="Напр., Київ"></label>
+      </div>
+      <div class="trip-type" role="radiogroup" aria-label="Тип поїздки">
+        <label><input type="radio" name="trip" value="В один бік" checked><span>В один бік</span></label>
+        <label><input type="radio" name="trip" value="Туди й назад"><span>Туди й назад</span></label>
+      </div>
+      <div class="estimate" aria-live="polite" hidden>
+        <span class="estimate__km"></span>
+        <b class="estimate__sum"></b>
+        <span class="estimate__note">Орієнтовно, за авто до 4 пасажирів. Точну ціну підтвердимо, коли зв'яжемося.</span>
+      </div>
+      <div class="f-row">
+        <label class="f"><span>Дата й час</span><input name="when" type="datetime-local"></label>
+        <label class="f"><span>Пасажирів</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
+      </div>
+      <div class="f-row">
+        <label class="f"><span>Ваше ім'я</span><input name="name" autocomplete="given-name"></label>
+        <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
+      </div>
+      <fieldset class="f f--radio">
+        <legend>Як з вами зв'язатися</legend>
+        <label><input type="radio" name="contact" value="Дзвінок" checked><span>Дзвінок</span></label>
+        <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
+        <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
+      </fieldset>
+      <label class="f"><span>Коментар</span><textarea name="comment" rows="2" placeholder="Багаж, дитяче крісло, тварина, зупинки…"></textarea></label>
+      <label class="f-hp" aria-hidden="true">Не заповнюйте<input name="website" tabindex="-1" autocomplete="off"></label>
+      <button class="btn btn--yellow btn--big order__btn" type="submit">Надіслати заявку</button>
+      <p class="order__msg" role="status" aria-live="polite"></p>
+      <datalist id="cities"></datalist>
+      <p class="order__note">Натискаючи кнопку, ви погоджуєтесь, що ми зв'яжемося з вами щодо поїздки.</p>
+    </form>
+  </div>
+</section>
+
 
 <!-- ============ ПРИВІТ, Я ЛЮСІ ============ -->
 <section class="sec" id="pro-nas">
@@ -186,6 +275,23 @@
   </div>
 </section>
 
+
+<!-- ============ ЯК ЗАМОВИТИ ============ -->
+<section class="sec sec--rule" id="yak">
+  <div class="wrap">
+    <div class="sec__head">
+      <p class="eyebrow">Як замовити</p>
+      <h2>Три кроки до поїздки</h2>
+    </div>
+    <ol class="steps" data-draw>
+      <li><span class="steps__dot">1</span><b>Зателефонуйте або напишіть</b><p>Скажіть, звідки й куди, дату й час, скільки буде людей і багажу. Бронюйте краще за день.</p></li>
+      <li><span class="steps__dot">2</span><b>Отримайте ціну одразу</b><p>Ціну називаємо під час розмови. У дорозі вона не зміниться.</p></li>
+      <li><span class="steps__dot">3</span><b>Напередодні: дані водія й авто</b><p>Ім'я водія, марка, колір і номер авто. Водій приїде за 10–15 хвилин до виїзду.</p></li>
+    </ol>
+  </div>
+</section>
+
+
 <!-- ============ ПОСЛУГИ ============ -->
 <section class="sec sec--rule" id="posluhy">
   <div class="wrap">
@@ -203,6 +309,7 @@
     </div>
   </div>
 </section>
+
 
 <!-- ============ ДЛЯ КОМПАНІЙ ============ -->
 <section class="sec sec--dark" id="kompaniyam">
@@ -227,38 +334,6 @@
   </div>
 </section>
 
-<!-- ============ ЯК ЗАМОВИТИ ============ -->
-<section class="sec sec--rule" id="yak">
-  <div class="wrap">
-    <div class="sec__head">
-      <p class="eyebrow">Як замовити</p>
-      <h2>Три кроки до поїздки</h2>
-    </div>
-    <ol class="steps" data-draw>
-      <li><span class="steps__dot">1</span><b>Зателефонуйте або напишіть</b><p>Скажіть, звідки й куди, дату й час, скільки буде людей і багажу. Бронюйте краще за день.</p></li>
-      <li><span class="steps__dot">2</span><b>Отримайте ціну одразу</b><p>Ціну називаємо під час розмови. У дорозі вона не зміниться.</p></li>
-      <li><span class="steps__dot">3</span><b>Напередодні: дані водія й авто</b><p>Ім'я водія, марка, колір і номер авто. Водій приїде за 10–15 хвилин до виїзду.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ ЧОМУ З НАМИ СПОКІЙНО ============ -->
-<section class="sec sec--yellow" id="spokiyno">
-  <div class="wrap">
-    <div class="sec__head">
-      <p class="eyebrow">Чому з нами спокійно</p>
-      <h2>Ви думаєте про справи, ми про дорогу</h2>
-    </div>
-    <ol class="perks">
-      <li><b>Комфортні авто</b><p>Тихий салон, зарядки для телефону. Можна працювати чи відпочивати.</p></li>
-      <li><b>Водії від Люсі</b><p>Кожного водія Люсі знає особисто і перевірила сама.</p></li>
-      <li><b>Завжди є вільне авто</b><p>Якщо одне авто зайняте, поїздку бере інший водій сервісу.</p></li>
-      <li><b>Пунктуальність</b><p>Подача за 10–15 хвилин до виїзду, час у дорозі плануємо із запасом.</p></li>
-      <li><b>Зупинки за потреби</b><p>Заправка, кава чи перепочинок, коли попросите.</p></li>
-      <li><b>Чистота й тиша</b><p>У салоні не курять. Музику й температуру обираєте ви.</p></li>
-    </ol>
-  </div>
-</section>
 
 <!-- ============ ПИТАННЯ ============ -->
 <section class="sec" id="pytannia">
@@ -269,6 +344,9 @@
       <p class="sec__note">Не знайшли відповідь? Зателефонуйте, Люсі підкаже.</p>
     </div>
     <div class="faq__list">
+      <details><summary>Скільки коштує поїздка?</summary><p>В один бік — 40 грн за кілометр, повернення авто назад не рахуємо. Туди й назад з вами — 25 грн за кілометр за весь шлях. Ціна за авто до 4 пасажирів. Орієнтовну суму покаже калькулятор у формі заявки, точну назвемо до поїздки.</p></details>
+      <details><summary>Чи їздите в комендантську годину?</summary><p>Так, працюємо цілодобово, зокрема під час комендантської години.</p></details>
+      <details><summary>Чи можна зупинитися в дорозі?</summary><p>Так. Заправка, кава, туалет чи перепочинок — скажіть водію, коли потрібно.</p></details>
       <details><summary>За скільки часу бронювати?</summary><p>Бажано за день до поїздки. Якщо їхати треба сьогодні, телефонуйте: пошукаємо вільне авто.</p></details>
       <details><summary>Як оплатити?</summary><p>Компанії платять на рахунок, ми надаємо рахунок і акт. Приватні клієнти платять готівкою або переказом. Для поїздок понад 300 км беремо завдаток.</p></details>
       <details><summary>Хто мене повезе?</summary><p>Люсі або водій сервісу, якого вона знає особисто. Напередодні ви отримаєте ім'я водія, марку, колір і номер авто.</p></details>
@@ -280,20 +358,8 @@
   </div>
 </section>
 
-<!-- ============ ВІДГУКИ (Google Карти) ============ -->
-<section class="sec sec--rule" id="vidhuky">
-  <div class="wrap reviews">
-    <div class="reviews__text">
-      <p class="eyebrow">Відгуки</p>
-      <h2>Відгуки клієнтів на&nbsp;Google Картах</h2>
-      <p class="sec__note">Клієнти пишуть відгуки самі, на Google Картах. Їздили з нами? Розкажіть, як пройшла поїздка: так Люсі Таксі легше знайдуть інші.</p>
-    </div>
-    <div class="reviews__cta">
-      <a class="btn btn--yellow btn--big" href="https://g.page/r/CXTeHo5c9uVREBE" target="_blank" rel="noopener" data-track="reviews_read"><svg aria-hidden="true"><use href="#i-pin"/></svg>Читати відгуки</a>
-      <a class="btn btn--line btn--big" href="https://g.page/r/CXTeHo5c9uVREBE/review" target="_blank" rel="noopener" data-track="reviews_write"><svg aria-hidden="true"><use href="#i-star"/></svg>Залишити відгук</a>
-    </div>
-  </div>
-</section>
+
+
 
 <!-- ============ ФІНАЛЬНИЙ ЗАКЛИК ============ -->
 <section class="final">
@@ -320,6 +386,7 @@
         <span class="logo__word">Люсі <b>Таксі</b></span>
       </a>
       <p>Люсі Таксі · поїздки по всій Україні<br>Працюємо цілодобово</p>
+      <p class="footer__lang"><a href="vodiyam/">Водіям: співпраця з Люсі Таксі</a></p>
       <p class="footer__lang"><span aria-current="page">Українською</span> · <a href="ru/" hreflang="ru" lang="ru">По-русски</a></p>
     </div>
     <div class="footer__contacts">
@@ -332,6 +399,7 @@
       </ul>
     </div>
   </div>
+  <div class="wrap footer__routes"><p>Напрямки: <a href="lviv-kyiv/">Львів — Київ</a> · <a href="kyiv-lviv/">Київ — Львів</a> · <a href="kyiv-odesa/">Київ — Одеса</a> · <a href="kyiv-dnipro/">Київ — Дніпро</a> · <a href="kyiv-kharkiv/">Київ — Харків</a> · <a href="kyiv-vinnytsia/">Київ — Вінниця</a> · <a href="lviv-bukovel/">Львів — Буковель</a> · <a href="lviv-truskavets/">Львів — Трускавець</a> · <a href="lviv-ivano-frankivsk/">Львів — Івано-Франківськ</a> · <a href="lviv-ternopil/">Львів — Тернопіль</a> · <a href="lviv-uzhhorod/">Львів — Ужгород</a> · <a href="lviv-shehyni/">Львів — Шегині</a></p></div>
   <div class="wrap footer__bottom">© <span id="year">2026</span> Люсі Таксі</div>
 </footer>
 
@@ -343,6 +411,7 @@
 </div>
 
 <script src="js/data.js" defer></script>
+<script src="js/routes.js" defer></script>
 <script src="js/main.js" defer></script>
 <!-- BEGIN PLERDY CODE -->
 <script data-plerdy_code='1'>

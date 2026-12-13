@@ -30,6 +30,104 @@
     if (A.ADS_ID && label) window.gtag("event", "conversion", { send_to: A.ADS_ID + "/" + label });
   });
 
+  /* ---------- Мітки джерела: запам'ятовуємо, звідки прийшов відвідувач ---------- */
+  try {
+    var qs = new URLSearchParams(location.search);
+    if (qs.get("gclid") || qs.get("utm_source") || !sessionStorage.getItem("lt_src")) {
+      var src = qs.get("gclid") ? "Google Ads" : (qs.get("utm_source") || (document.referrer ? new URL(document.referrer).hostname : "прямий захід"));
+      sessionStorage.setItem("lt_src", src + (qs.get("utm_campaign") ? " / " + qs.get("utm_campaign") : ""));
+    }
+  } catch (err) {}
+
+  /* ---------- Форма заявки ---------- */
+  var form = document.getElementById("order-form");
+  if (form) {
+    var ru = document.documentElement.lang === "ru";
+    var T = ru ? {
+      need: "Заполните, пожалуйста: откуда, куда и телефон.",
+      phone: "Проверьте номер телефона.",
+      sending: "Отправляем…",
+      ok: "Спасибо! Заявку получили. Свяжемся с вами в ближайшее время. Если срочно, звоните 093 842 53 63.",
+      err: "Не удалось отправить. Позвоните нам: 093 842 53 63 или напишите в Viber/Telegram."
+    } : {
+      need: "Заповніть, будь ласка: звідки, куди й телефон.",
+      phone: "Перевірте номер телефону.",
+      sending: "Надсилаємо…",
+      ok: "Дякуємо! Заявку отримали. Зв'яжемося з вами найближчим часом. Якщо терміново, дзвоніть 093 842 53 63.",
+      err: "Не вдалося надіслати. Зателефонуйте нам: 093 842 53 63 або напишіть у Viber/Telegram."
+    };
+    var msg = form.querySelector(".order__msg");
+    var btn = form.querySelector(".order__btn");
+    var say = function (text, cls) { msg.textContent = text; msg.className = "order__msg" + (cls ? " " + cls : ""); };
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var f = form.elements, bad = [];
+      ["from", "to", "phone"].forEach(function (n) {
+        var empty = !f[n].value.trim();
+        f[n].setAttribute("aria-invalid", empty ? "true" : "false");
+        if (empty) bad.push(f[n]);
+      });
+      if (bad.length) { say(T.need, "is-err"); bad[0].focus(); return; }
+      var digits = f.phone.value.replace(/\D/g, "");
+      if (digits.length < 9 || digits.length > 13) { f.phone.setAttribute("aria-invalid", "true"); say(T.phone, "is-err"); f.phone.focus(); return; }
+      if (f.website.value) { say(T.ok, "is-ok"); form.reset(); return; } // бот-спамер
+      var data = {
+        from: f.from.value.trim(), to: f.to.value.trim(), when: f.when.value, pax: f.pax.value,
+        name: f.name.value.trim(), phone: f.phone.value.trim(), contact: (form.querySelector("[name=contact]:checked") || {}).value || "",
+        trip: (form.querySelector("[name=trip]:checked") || {}).value || "", estimate: lastEstimate,
+        comment: f.comment.value.trim(), lang: ru ? "ru" : "uk", page: location.href.split("#")[0],
+        source: (function () { try { return sessionStorage.getItem("lt_src") || ""; } catch (err) { return ""; } })()
+      };
+      var done = function () {
+        say(T.ok, "is-ok"); form.reset(); btn.disabled = false; var eb = form.querySelector(".estimate"); if (eb) eb.hidden = true;
+        window.gtag("event", "generate_lead", { form: "order", route: data.from + " → " + data.to });
+        var label = A.ADS_LABELS && A.ADS_LABELS.lead;
+        if (A.ADS_ID && label) window.gtag("event", "conversion", { send_to: A.ADS_ID + "/" + label });
+      };
+      if (!S.LEAD_ENDPOINT) { say(T.err, "is-err"); return; }
+      btn.disabled = true; say(T.sending);
+      fetch(S.LEAD_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(data) })
+        .then(done)
+        .catch(function () { btn.disabled = false; say(T.err, "is-err"); });
+    });
+  }
+
+  /* ---------- Калькулятор орієнтовної ціни + плитки напрямків ---------- */
+  var KM = window.LT_KM || {}, PR = window.LT_PRICES || { oneWay: 40, roundTrip: 25 };
+  var norm = function (v) { return String(v || "").toLowerCase().replace(/^(м\.|місто|г\.|город)\s*/, "").replace(/[ʼ'’`]/g, "").replace(/ё/g, "е").trim(); };
+  var ALIAS = { "киев": "Київ", "львов": "Львів", "днепр": "Дніпро", "харьков": "Харків", "одесса": "Одеса", "винница": "Вінниця", "житомир": "Житомир", "ровно": "Рівне", "луцк": "Луцьк", "тернополь": "Тернопіль", "ивано-франковск": "Івано-Франківськ", "франківськ": "Івано-Франківськ", "ужгород": "Ужгород", "черновцы": "Чернівці", "хмельницкий": "Хмельницький", "полтава": "Полтава", "черкассы": "Черкаси", "чернигов": "Чернігів", "сумы": "Суми", "запорожье": "Запоріжжя", "кропивницкий": "Кропивницький", "николаев": "Миколаїв", "буковель": "Буковель", "трускавец": "Трускавець", "белая церковь": "Біла Церква", "борисполь": "Бориспіль", "умань": "Умань", "мукачево": "Мукачево", "моршин": "Моршин", "сколе": "Сколе", "славское": "Славське", "шегини": "Шегині", "краковец": "Краковець", "рава-русская": "Рава-Руська", "ягодин": "Ягодин", "стрый": "Стрий", "дрогобыч": "Дрогобич", "яремче": "Яремче" };
+  var names = {};
+  Object.keys(KM).forEach(function (a) { names[norm(a)] = a; Object.keys(KM[a]).forEach(function (b) { names[norm(b)] = b; }); });
+  var city = function (v) { var n = norm(v); return names[n] || ALIAS[n] || null; };
+  var kmBetween = function (a, b) { a = city(a); b = city(b); if (!a || !b || a === b) return 0; return (KM[a] && KM[a][b]) || (KM[b] && KM[b][a]) || 0; };
+  var money = function (n) { return String(Math.round(n / 100) * 100).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " грн"; };
+  var lastEstimate = "";
+  var dl = document.getElementById("cities");
+  if (dl) Object.keys(names).map(function (k) { return names[k]; }).sort().forEach(function (n) { var o = document.createElement("option"); o.value = n; dl.appendChild(o); });
+  function updateEstimate() {
+    if (!form) return;
+    var box = form.querySelector(".estimate"); if (!box) return;
+    var km = kmBetween(form.elements.from.value, form.elements.to.value);
+    var round = (form.querySelector("[name=trip]:checked") || {}).value === (document.documentElement.lang === "ru" ? "Туда и обратно" : "Туди й назад");
+    if (!km) { box.hidden = true; lastEstimate = ""; return; }
+    var sum = round ? km * 2 * PR.roundTrip : km * PR.oneWay;
+    var hh = Math.max(1, Math.round(km / 80 * 2) / 2); var hTxt = String(hh).replace(".", ",") + " год";
+    box.querySelector(".estimate__km").textContent = "≈ " + km + " км · у дорозі ≈ " + hTxt + (round ? " · туди й назад " + km * 2 + " км" : "");
+    box.querySelector(".estimate__sum").textContent = "≈ " + money(sum);
+    box.hidden = false; lastEstimate = "≈ " + money(sum) + " (" + km + " км, " + (round ? "туди й назад" : "в один бік") + ")";
+  }
+  if (form) {
+    updateEstimate();
+    ["input", "change"].forEach(function (ev) { form.addEventListener(ev, function (e) { if (/^(from|to|trip)$/.test(e.target.name)) updateEstimate(); }); });
+    document.querySelectorAll(".route[data-from]").forEach(function (a) {
+      a.addEventListener("click", function () {
+        form.elements.from.value = a.getAttribute("data-from"); form.elements.to.value = a.getAttribute("data-to");
+        updateEstimate();
+        window.gtag("event", "route_click", { route: a.getAttribute("data-from") + " → " + a.getAttribute("data-to") });
+      });
+    });
+  }
+
   /* ---------- Мобільне меню ---------- */
   var burger = document.querySelector(".burger");
   var nav = document.getElementById("nav");
@@ -92,7 +190,7 @@
 
   /* ---------- Поява блоків ---------- */
   if (!reduce && "IntersectionObserver" in window) {
-    var groups = [".sec__head", ".story__text", ".reviews__text", ".reviews__cta", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
+    var groups = [".sec__head", ".story__text", ".review", ".reviews__cta", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
     var io = new IntersectionObserver(function (en) {
       en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("is-in"); io.unobserve(x.target); } });
     }, { rootMargin: "0px 0px -10% 0px" });
