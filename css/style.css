@@ -518,3 +518,33 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* ---------- Жовті секції: про нас, питання ---------- */
 .sec--yellow .faq summary::after{background:var(--w)}
 .sec--yellow + .sec--yellow{border-top:0}
+
+/* ---------- Калькулятор на першому екрані ---------- */
+.hero--b .hero__top{align-items:start}
+.hero__text .hero__alt{text-align:left;margin-top:18px}
+.hero__text .order__list{margin-top:18px}
+.hero__form{gap:14px}
+.hero__form-h{font-size:22px;font-weight:800;letter-spacing:-.02em;margin:0}
+.more{border:2px solid var(--b);border-radius:4px}
+.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:10px 14px;font-weight:700;font-size:15px}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";flex:none;font-size:22px;line-height:1;font-weight:800;transition:transform .25s var(--ease)}
+.more[open] summary::after{transform:rotate(45deg)}
+.more__in{display:grid;gap:14px;padding:0 14px 16px}
+@media (min-width:1024px){.hero--b .hero__top{grid-template-columns:6fr 5fr;gap:56px}}
+@media (max-width:1023px){.hero__text .order__list{display:none}.hero--b .rating--hero{margin-top:12px;padding:6px 10px}.hero__text .hero__alt{margin-top:12px}.hero--b .hero__top{gap:18px}}
+
+/* ---------- Чорний перший екран ---------- */
+.hero--b{background:var(--b);color:var(--w)}
+.hero--b .lead,.hero--b .hero__alt,.hero--b .routes__note,.hero--b .crumbs{color:var(--w)}
+.hero--b .hero__alt a,.hero--b .crumbs a{color:var(--y)}
+.hero--b .order__list li::before{border-color:var(--y)}
+.hero--b .eyebrow{color:var(--y)}
+.hero--b .eyebrow::before{background:var(--y);border-color:var(--y)}
+.hero--b .rating,.hero--b .route,.hero--b .price-card,.hero--b .order__form{color:var(--b)}
+.hero--b .rating,.hero--b .route{border-color:var(--w)}
+.hero--b .route:hover{box-shadow:5px 5px 0 var(--y)}
+.hero--b .order__form{border-color:var(--w);box-shadow:8px 8px 0 var(--y)}
+.hero--b .price-card{border-color:var(--w);box-shadow:8px 8px 0 var(--y)}
+.hero--b h1{color:var(--w)}
+.hero--b + .sec--yellow{border-top:0}

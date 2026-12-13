@@ -124,40 +124,42 @@
       </ul>
     </div>
     <form class="order__form" id="order-form" novalidate>
-      <div class="f-row">
-        <label class="f"><span>Звідки *</span><input name="from" value="Львів" required list="cities" autocomplete="off" placeholder="Напр., Львів"></label>
-        <label class="f"><span>Куди *</span><input name="to" value="Ужгород" required list="cities" autocomplete="off" placeholder="Напр., Київ"></label>
-      </div>
-      <div class="trip-type" role="radiogroup" aria-label="Тип поїздки">
-        <label><input type="radio" name="trip" value="В один бік" checked><span>В один бік</span></label>
-        <label><input type="radio" name="trip" value="Туди й назад"><span>Туди й назад</span></label>
-      </div>
-      <div class="estimate" aria-live="polite" hidden>
-        <span class="estimate__km"></span>
-        <b class="estimate__sum"></b>
-        <span class="estimate__note">Орієнтовно, за авто до 4 пасажирів. Точну ціну підтвердимо, коли зв'яжемося.</span>
-      </div>
-      <div class="f-row">
-        <label class="f"><span>Дата й час</span><input name="when" type="datetime-local"></label>
-        <label class="f"><span>Пасажирів</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
-      </div>
-      <div class="f-row">
-        <label class="f"><span>Ваше ім'я</span><input name="name" autocomplete="given-name"></label>
+        <div class="f-row">
+          <label class="f"><span>Звідки *</span><input name="from" value="Львів" required list="cities" autocomplete="off" placeholder="Напр., Львів"></label>
+          <label class="f"><span>Куди *</span><input name="to" value="Ужгород" required list="cities" autocomplete="off" placeholder="Напр., Київ"></label>
+        </div>
+        <div class="trip-type" role="radiogroup" aria-label="Тип поїздки">
+          <label><input type="radio" name="trip" value="В один бік" checked><span>В один бік</span></label>
+          <label><input type="radio" name="trip" value="Туди й назад"><span>Туди й назад</span></label>
+        </div>
+        <div class="estimate" aria-live="polite" hidden>
+          <span class="estimate__km"></span>
+          <b class="estimate__sum"></b>
+          <span class="estimate__note">Орієнтовно, за авто до 4 пасажирів. Точну ціну підтвердимо, коли зв'яжемося.</span>
+        </div>
         <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
-      </div>
-      <fieldset class="f f--radio">
-        <legend>Як з вами зв'язатися</legend>
-        <label><input type="radio" name="contact" value="Дзвінок" checked><span>Дзвінок</span></label>
-        <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
-        <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
-      </fieldset>
-      <label class="f"><span>Коментар</span><textarea name="comment" rows="2" placeholder="Багаж, дитяче крісло, тварина, зупинки…"></textarea></label>
-      <label class="f-hp" aria-hidden="true">Не заповнюйте<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn btn--yellow btn--big order__btn" type="submit">Надіслати заявку</button>
-      <p class="order__msg" role="status" aria-live="polite"></p>
-      <datalist id="cities"></datalist>
-      <p class="order__note">Натискаючи кнопку, ви погоджуєтесь, що ми зв'яжемося з вами щодо поїздки.</p>
-    </form>
+        <fieldset class="f f--radio">
+          <legend>Як з вами зв'язатися</legend>
+          <label><input type="radio" name="contact" value="Дзвінок" checked><span>Дзвінок</span></label>
+          <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
+          <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
+        </fieldset>
+        <details class="more">
+          <summary>Дата, пасажири, ім'я, побажання</summary>
+          <div class="more__in"><div class="f-row">
+          <label class="f"><span>Дата й час</span><input name="when" type="datetime-local"></label>
+          <label class="f"><span>Пасажирів</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
+        </div>
+          <label class="f"><span>Ваше ім'я</span><input name="name" autocomplete="given-name"></label>
+          <label class="f"><span>Коментар</span><textarea name="comment" rows="2" placeholder="Багаж, дитяче крісло, тварина, зупинки…"></textarea></label>
+          </div>
+        </details>
+        <label class="f-hp" aria-hidden="true">Не заповнюйте<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn btn--yellow btn--big order__btn" type="submit">Надіслати заявку</button>
+        <p class="order__msg" role="status" aria-live="polite"></p>
+        <datalist id="cities"></datalist>
+        <p class="order__note">Натискаючи кнопку, ви погоджуєтесь, що ми зв'яжемося з вами щодо поїздки.</p>
+      </form>
   </div>
 </section>
 
@@ -168,10 +170,6 @@
     <ul class="routes__grid">
         <li><a class="route" href="../lviv-kyiv/"><span>Львів →</span><b>Київ</b><em>≈ 21 600 грн</em><small>540 км · 6–7 год</small></a></li>
         <li><a class="route" href="../kyiv-lviv/"><span>Київ →</span><b>Львів</b><em>≈ 21 600 грн</em><small>540 км · 6–7 год</small></a></li>
-        <li><a class="route" href="../kyiv-odesa/"><span>Київ →</span><b>Одеса</b><em>≈ 19 000 грн</em><small>475 км · ≈ 6 год</small></a></li>
-        <li><a class="route" href="../kyiv-dnipro/"><span>Київ →</span><b>Дніпро</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 год</small></a></li>
-        <li><a class="route" href="../kyiv-kharkiv/"><span>Київ →</span><b>Харків</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 год</small></a></li>
-        <li><a class="route" href="../kyiv-vinnytsia/"><span>Київ →</span><b>Вінниця</b><em>≈ 10 600 грн</em><small>265 км · ≈ 3,5 год</small></a></li>
         <li><a class="route" href="../lviv-bukovel/"><span>Львів →</span><b>Буковель</b><em>≈ 10 000 грн</em><small>250 км · ≈ 4 год</small></a></li>
         <li><a class="route" href="../lviv-truskavets/"><span>Львів →</span><b>Трускавець</b><em>≈ 3 800 грн</em><small>95 км · ≈ 1,5 год</small></a></li>
         <li><a class="route" href="../lviv-ivano-frankivsk/"><span>Львів →</span><b>Івано-Франківськ</b><em>≈ 5 400 грн</em><small>135 км · ≈ 2 год</small></a></li>
@@ -227,7 +225,7 @@
       </ul>
     </div>
   </div>
-  <div class="wrap footer__routes"><p>Напрямки: <a href="lviv-kyiv/">Львів — Київ</a> · <a href="kyiv-lviv/">Київ — Львів</a> · <a href="kyiv-odesa/">Київ — Одеса</a> · <a href="kyiv-dnipro/">Київ — Дніпро</a> · <a href="kyiv-kharkiv/">Київ — Харків</a> · <a href="kyiv-vinnytsia/">Київ — Вінниця</a> · <a href="lviv-bukovel/">Львів — Буковель</a> · <a href="lviv-truskavets/">Львів — Трускавець</a> · <a href="lviv-ivano-frankivsk/">Львів — Івано-Франківськ</a> · <a href="lviv-ternopil/">Львів — Тернопіль</a> · <a href="lviv-uzhhorod/">Львів — Ужгород</a> · <a href="lviv-shehyni/">Львів — Шегині</a></p></div>
+  <div class="wrap footer__routes"><p>З Києва: <a href="../kyiv-lviv/">Київ — Львів</a> · <a href="../kyiv-odesa/">Київ — Одеса</a> · <a href="../kyiv-dnipro/">Київ — Дніпро</a> · <a href="../kyiv-kharkiv/">Київ — Харків</a> · <a href="../kyiv-vinnytsia/">Київ — Вінниця</a> · <a href="../kyiv-bukovel/">Київ — Буковель</a> · <a href="../kyiv-zhytomyr/">Київ — Житомир</a> · <a href="../kyiv-cherkasy/">Київ — Черкаси</a> · <a href="../kyiv-chernihiv/">Київ — Чернігів</a> · <a href="../kyiv-poltava/">Київ — Полтава</a> · <a href="../kyiv-rivne/">Київ — Рівне</a> · <a href="../kyiv-uman/">Київ — Умань</a> · <a href="../kyiv-ternopil/">Київ — Тернопіль</a></p><p>Зі Львова: <a href="../lviv-kyiv/">Львів — Київ</a> · <a href="../lviv-bukovel/">Львів — Буковель</a> · <a href="../lviv-truskavets/">Львів — Трускавець</a> · <a href="../lviv-ivano-frankivsk/">Львів — Івано-Франківськ</a> · <a href="../lviv-ternopil/">Львів — Тернопіль</a> · <a href="../lviv-uzhhorod/">Львів — Ужгород</a> · <a href="../lviv-shehyni/">Львів — Шегині</a></p></div>
   <div class="wrap footer__bottom">© <span id="year">2026</span> Люсі Таксі</div>
 </footer>
 

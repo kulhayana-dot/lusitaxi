@@ -19,6 +19,14 @@
 - [Таксі Київ — Дніпро](https://lusitaxi.com.ua/kyiv-dnipro/): 480 км  ≈ 19 200 грн
 - [Таксі Київ — Харків](https://lusitaxi.com.ua/kyiv-kharkiv/): 480 км  ≈ 19 200 грн
 - [Таксі Київ — Вінниця](https://lusitaxi.com.ua/kyiv-vinnytsia/): 265 км  ≈ 10 600 грн
+- [Таксі Київ — Буковель](https://lusitaxi.com.ua/kyiv-bukovel/): 660 км  ≈ 26 400 грн
+- [Таксі Київ — Житомир](https://lusitaxi.com.ua/kyiv-zhytomyr/): 140 км  ≈ 5 600 грн
+- [Таксі Київ — Черкаси](https://lusitaxi.com.ua/kyiv-cherkasy/): 190 км  ≈ 7 600 грн
+- [Таксі Київ — Чернігів](https://lusitaxi.com.ua/kyiv-chernihiv/): 145 км  ≈ 5 800 грн
+- [Таксі Київ — Полтава](https://lusitaxi.com.ua/kyiv-poltava/): 345 км  ≈ 13 800 грн
+- [Таксі Київ — Рівне](https://lusitaxi.com.ua/kyiv-rivne/): 330 км  ≈ 13 200 грн
+- [Таксі Київ — Умань](https://lusitaxi.com.ua/kyiv-uman/): 210 км  ≈ 8 400 грн
+- [Таксі Київ — Тернопіль](https://lusitaxi.com.ua/kyiv-ternopil/): 420 км  ≈ 16 800 грн
 - [Таксі Львів — Буковель](https://lusitaxi.com.ua/lviv-bukovel/): 250 км  ≈ 10 000 грн
 - [Таксі Львів — Трускавець](https://lusitaxi.com.ua/lviv-truskavets/): 95 км  ≈ 3 800 грн
 - [Таксі Львів — Івано-Франківськ](https://lusitaxi.com.ua/lviv-ivano-frankivsk/): 135 км  ≈ 5 400 грн

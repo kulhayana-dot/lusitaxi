@@ -127,22 +127,67 @@
         <h1>Такси между городами Украины</h1>
         <p class="lead">Любой город, любое расстояние. Комфортные машины и проверенные водители.</p>
         <a class="rating rating--hero" href="#vidhuky"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>11 отзывов на Google Картах</span></a>
+        <p class="hero__alt">Или звоните <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a> · <a href="viber://chat?number=%2B380938425363" data-track="viber">Viber</a> · <a href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram">Telegram</a></p>
+        <ul class="order__list">
+          <li>Цену называем сразу, в дороге она не меняется</li>
+          <li>Работаем круглосуточно, и в комендантский час</li>
+        </ul>
       </div>
-      <div class="hero__act">
-        <a class="btn btn--yellow btn--big" href="#zaiavka">Узнать цену поездки</a>
-        <p class="hero__alt">или звоните <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a> · <a href="viber://chat?number=%2B380938425363" data-track="viber">Viber</a> · <a href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram">Telegram</a></p>
+      <div class="hero__act" id="zaiavka">
+        <form class="order__form hero__form" id="order-form" novalidate>
+        <p class="hero__form-h">Рассчитать поездку</p>
+        <div class="f-row">
+          <label class="f"><span>Откуда *</span><input name="from" required list="cities" autocomplete="off" placeholder="Напр., Львов"></label>
+          <label class="f"><span>Куда *</span><input name="to" required list="cities" autocomplete="off" placeholder="Напр., Киев"></label>
+        </div>
+        <div class="trip-type" role="radiogroup" aria-label="Тип поездки">
+          <label><input type="radio" name="trip" value="В одну сторону" checked><span>В одну сторону</span></label>
+          <label><input type="radio" name="trip" value="Туда и обратно"><span>Туда и обратно</span></label>
+        </div>
+        <div class="estimate" aria-live="polite" hidden>
+          <span class="estimate__km"></span>
+          <b class="estimate__sum"></b>
+          <span class="estimate__note">Ориентировочно, за авто до 4 пассажиров. Точную цену подтвердим, когда свяжемся.</span>
+        </div>
+        <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
+        <fieldset class="f f--radio">
+          <legend>Как с вами связаться</legend>
+          <label><input type="radio" name="contact" value="Звонок" checked><span>Звонок</span></label>
+          <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
+          <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
+        </fieldset>
+        <details class="more">
+          <summary>Дата, пассажиры, имя, пожелания</summary>
+          <div class="more__in"><div class="f-row">
+          <label class="f"><span>Дата и время</span><input name="when" type="datetime-local"></label>
+          <label class="f"><span>Пассажиров</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
+        </div>
+          <label class="f"><span>Ваше имя</span><input name="name" autocomplete="given-name"></label>
+          <label class="f"><span>Комментарий</span><textarea name="comment" rows="2" placeholder="Багаж, детское кресло, животное, остановки…"></textarea></label>
+          </div>
+        </details>
+        <label class="f-hp" aria-hidden="true">Не заполняйте<input name="website" tabindex="-1" autocomplete="off"></label>
+        <button class="btn btn--yellow btn--big order__btn" type="submit">Отправить заявку</button>
+        <p class="order__msg" role="status" aria-live="polite"></p>
+        <datalist id="cities"></datalist>
+        <p class="order__note">Нажимая кнопку, вы соглашаетесь, что мы свяжемся с вами по поводу поездки.</p>
+      </form>
       </div>
     </div>
     <div class="routes" id="napryamky">
       <p class="eyebrow">Популярные направления</p>
       <ul class="routes__grid">
-        <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Киев"><span>Львов →</span><b>Киев</b><em>≈ 21 600 грн</em><small>540 км · 6–7 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Львов"><span>Киев →</span><b>Львов</b><em>≈ 21 600 грн</em><small>540 км · 6–7 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Киев"><span>Львов →</span><b>Киев</b><em>≈ 21 600 грн</em><small>540 км · 6–7 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Одесса"><span>Киев →</span><b>Одесса</b><em>≈ 19 000 грн</em><small>475 км · ≈ 6 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Буковель"><span>Львов →</span><b>Буковель</b><em>≈ 10 000 грн</em><small>250 км · ≈ 4 ч</small></a></li>
-        <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Трускавец"><span>Львов →</span><b>Трускавец</b><em>≈ 3 800 грн</em><small>95 км · ≈ 1,5 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Днепр"><span>Киев →</span><b>Днепр</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Трускавец"><span>Львов →</span><b>Трускавец</b><em>≈ 3 800 грн</em><small>95 км · ≈ 1,5 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Харьков"><span>Киев →</span><b>Харьков</b><em>≈ 19 200 грн</em><small>480 км · ≈ 6 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Ужгород"><span>Львов →</span><b>Ужгород</b><em>≈ 10 600 грн</em><small>265 км · 4–5 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Буковель"><span>Киев →</span><b>Буковель</b><em>≈ 26 400 грн</em><small>660 км · 8–9 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Ивано-Франковск"><span>Львов →</span><b>Ивано-Франковск</b><em>≈ 5 400 грн</em><small>135 км · ≈ 2 ч</small></a></li>
+        <li><a class="route" href="#zaiavka" data-from="Киев" data-to="Винница"><span>Киев →</span><b>Винница</b><em>≈ 10 600 грн</em><small>265 км · ≈ 3,5 ч</small></a></li>
         <li><a class="route" href="#zaiavka" data-from="Львов" data-to="Шегини"><span>Львов →</span><b>Граница (Шегини)</b><em>≈ 3 200 грн</em><small>80 км · ≈ 1,5 ч</small></a></li>
       </ul>
       <p class="routes__note">Цена за авто до 4 пассажиров, комфорт и бизнес-класс. В одну сторону — 40&nbsp;грн/км, обратный путь машины не считаем. Туда и обратно — 25&nbsp;грн/км. Нет нужного города? Везём куда скажете.</p>
@@ -194,56 +239,7 @@
   </div>
 </section>
 
-<!-- ============ ЗАЯВКА ОНЛАЙН ============ -->
-<section class="sec" id="zaiavka">
-  <div class="wrap order">
-    <div class="order__text">
-      <p class="eyebrow">Заявка онлайн</p>
-      <h2>Рассчитать поездку</h2>
-      <p class="lead">Напишите, откуда и куда едете. Мы перезвоним или напишем вам и назовём цену.</p>
-      <ul class="order__list">
-        <li>Цену называем сразу, в дороге она не меняется</li>
-        <li>Бронируйте лучше за день до поездки</li>
-        <li>Срочно? Звоните: <a href="tel:+380938425363" data-track="call">093&nbsp;842&nbsp;53&nbsp;63</a></li>
-      </ul>
-    </div>
-    <form class="order__form" id="order-form" novalidate>
-      <div class="f-row">
-        <label class="f"><span>Откуда *</span><input name="from" required list="cities" autocomplete="off" placeholder="Напр., Львов"></label>
-        <label class="f"><span>Куда *</span><input name="to" required list="cities" autocomplete="off" placeholder="Напр., Киев"></label>
-      </div>
-      <div class="trip-type" role="radiogroup" aria-label="Тип поездки">
-        <label><input type="radio" name="trip" value="В одну сторону" checked><span>В одну сторону</span></label>
-        <label><input type="radio" name="trip" value="Туда и обратно"><span>Туда и обратно</span></label>
-      </div>
-      <div class="estimate" aria-live="polite" hidden>
-        <span class="estimate__km"></span>
-        <b class="estimate__sum"></b>
-        <span class="estimate__note">Ориентировочно, за авто до 4 пассажиров. Точную цену подтвердим, когда свяжемся.</span>
-      </div>
-      <div class="f-row">
-        <label class="f"><span>Дата и время</span><input name="when" type="datetime-local"></label>
-        <label class="f"><span>Пассажиров</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
-      </div>
-      <div class="f-row">
-        <label class="f"><span>Ваше имя</span><input name="name" autocomplete="given-name"></label>
-        <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
-      </div>
-      <fieldset class="f f--radio">
-        <legend>Как с вами связаться</legend>
-        <label><input type="radio" name="contact" value="Звонок" checked><span>Звонок</span></label>
-        <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
-        <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
-      </fieldset>
-      <label class="f"><span>Комментарий</span><textarea name="comment" rows="2" placeholder="Багаж, детское кресло, животное, остановки…"></textarea></label>
-      <label class="f-hp" aria-hidden="true">Не заполняйте<input name="website" tabindex="-1" autocomplete="off"></label>
-      <button class="btn btn--yellow btn--big order__btn" type="submit">Отправить заявку</button>
-      <p class="order__msg" role="status" aria-live="polite"></p>
-      <datalist id="cities"></datalist>
-      <p class="order__note">Нажимая кнопку, вы соглашаетесь, что мы свяжемся с вами по поводу поездки.</p>
-    </form>
-  </div>
-</section>
+
 
 
 <!-- ============ ПРИВІТ, Я ЛЮСІ ============ -->
@@ -401,7 +397,7 @@
       </ul>
     </div>
   </div>
-  <div class="wrap footer__routes"><p>Направления: <a href="lviv-kyiv/">Львов — Киев</a> · <a href="kyiv-lviv/">Киев — Львов</a> · <a href="kyiv-odesa/">Киев — Одесса</a> · <a href="kyiv-dnipro/">Киев — Днепр</a> · <a href="kyiv-kharkiv/">Киев — Харьков</a> · <a href="kyiv-vinnytsia/">Киев — Винница</a> · <a href="lviv-bukovel/">Львов — Буковель</a> · <a href="lviv-truskavets/">Львов — Трускавец</a> · <a href="lviv-ivano-frankivsk/">Львов — Ивано-Франковск</a> · <a href="lviv-ternopil/">Львов — Тернополь</a> · <a href="lviv-uzhhorod/">Львов — Ужгород</a> · <a href="lviv-shehyni/">Львов — Шегини</a></p></div>
+  <div class="wrap footer__routes"><p>Из Киева: <a href="kyiv-lviv/">Киев — Львов</a> · <a href="kyiv-odesa/">Киев — Одесса</a> · <a href="kyiv-dnipro/">Киев — Днепр</a> · <a href="kyiv-kharkiv/">Киев — Харьков</a> · <a href="kyiv-vinnytsia/">Киев — Винница</a> · <a href="kyiv-bukovel/">Киев — Буковель</a> · <a href="kyiv-zhytomyr/">Киев — Житомир</a> · <a href="kyiv-cherkasy/">Киев — Черкассы</a> · <a href="kyiv-chernihiv/">Киев — Чернигов</a> · <a href="kyiv-poltava/">Киев — Полтава</a> · <a href="kyiv-rivne/">Киев — Ровно</a> · <a href="kyiv-uman/">Киев — Умань</a> · <a href="kyiv-ternopil/">Киев — Тернополь</a></p><p>Из Львова: <a href="lviv-kyiv/">Львов — Киев</a> · <a href="lviv-bukovel/">Львов — Буковель</a> · <a href="lviv-truskavets/">Львов — Трускавец</a> · <a href="lviv-ivano-frankivsk/">Львов — Ивано-Франковск</a> · <a href="lviv-ternopil/">Львов — Тернополь</a> · <a href="lviv-uzhhorod/">Львов — Ужгород</a> · <a href="lviv-shehyni/">Львов — Шегини</a></p></div>
   <div class="wrap footer__bottom">© <span id="year">2026</span> Люсі Таксі</div>
 </footer>
 
