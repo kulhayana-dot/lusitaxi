@@ -103,7 +103,9 @@
   var money = function (n) { return String(Math.round(n / 100) * 100).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " грн"; };
   var lastEstimate = "";
   var dl = document.getElementById("cities");
-  if (dl) Object.keys(names).map(function (k) { return names[k]; }).sort().forEach(function (n) { var o = document.createElement("option"); o.value = n; dl.appendChild(o); });
+  var RU = { "Київ": "Киев", "Львів": "Львов", "Дніпро": "Днепр", "Харків": "Харьков", "Одеса": "Одесса", "Вінниця": "Винница", "Рівне": "Ровно", "Луцьк": "Луцк", "Тернопіль": "Тернополь", "Івано-Франківськ": "Ивано-Франковск", "Чернівці": "Черновцы", "Хмельницький": "Хмельницкий", "Черкаси": "Черкассы", "Чернігів": "Чернигов", "Суми": "Сумы", "Запоріжжя": "Запорожье", "Кропивницький": "Кропивницкий", "Миколаїв": "Николаев", "Трускавець": "Трускавец", "Біла Церква": "Белая Церковь", "Бориспіль": "Борисполь", "Умань": "Умань", "Славське": "Славское", "Шегині": "Шегини", "Краковець": "Краковец", "Рава-Руська": "Рава-Русская", "Стрий": "Стрый", "Дрогобич": "Дрогобыч" };
+  if (dl && document.documentElement.lang === "ru") Object.keys(names).map(function (k) { var n = names[k]; return RU[n] || n; }).sort().forEach(function (n) { var o = document.createElement("option"); o.value = n; dl.appendChild(o); });
+  else if (dl) Object.keys(names).map(function (k) { return names[k]; }).sort().forEach(function (n) { var o = document.createElement("option"); o.value = n; dl.appendChild(o); });
   function updateEstimate() {
     if (!form) return;
     var box = form.querySelector(".estimate"); if (!box) return;
@@ -111,8 +113,9 @@
     var round = (form.querySelector("[name=trip]:checked") || {}).value === (document.documentElement.lang === "ru" ? "Туда и обратно" : "Туди й назад");
     if (!km) { box.hidden = true; lastEstimate = ""; return; }
     var sum = round ? km * 2 * PR.roundTrip : km * PR.oneWay;
-    var hh = Math.max(1, Math.round(km / 80 * 2) / 2); var hTxt = String(hh).replace(".", ",") + " год";
-    box.querySelector(".estimate__km").textContent = "≈ " + km + " км · у дорозі ≈ " + hTxt + (round ? " · туди й назад " + km * 2 + " км" : "");
+    var isRu = document.documentElement.lang === "ru";
+    var hh = Math.max(1, Math.round(km / 80 * 2) / 2); var hTxt = String(hh).replace(".", ",") + (isRu ? " ч" : " год");
+    box.querySelector(".estimate__km").textContent = "≈ " + km + " км · " + (isRu ? "в пути" : "у дорозі") + " ≈ " + hTxt + (round ? (isRu ? " · туда и обратно " : " · туди й назад ") + km * 2 + " км" : "");
     box.querySelector(".estimate__sum").textContent = "≈ " + money(sum);
     box.hidden = false; lastEstimate = "≈ " + money(sum) + " (" + km + " км, " + (round ? "туди й назад" : "в один бік") + ")";
   }

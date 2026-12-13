@@ -2,51 +2,226 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lusitaxi.com.ua/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/"/>
   </url>
   <url>
     <loc>https://lusitaxi.com.ua/ru/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/"/>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/kyiv-dnipro/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/kyiv-kharkiv/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/kyiv-lviv/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/kyiv-odesa/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/kyiv-vinnytsia/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-bukovel/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-ivano-frankivsk/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-kyiv/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-shehyni/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-ternopil/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-truskavets/</loc>
-  </url>
-  <url>
-    <loc>https://lusitaxi.com.ua/lviv-uzhhorod/</loc>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/"/>
   </url>
   <url>
     <loc>https://lusitaxi.com.ua/vodiyam/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/vodiyam/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/vodiyam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/vodiyam/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/vodiyam/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/vodiyam/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/vodiyam/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/vodiyam/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-kyiv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-kyiv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-kyiv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-kyiv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-kyiv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-kyiv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-kyiv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-kyiv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-lviv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-lviv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-lviv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-lviv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/kyiv-lviv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-lviv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-lviv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-lviv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-odesa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-odesa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-odesa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-odesa/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/kyiv-odesa/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-odesa/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-odesa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-odesa/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-dnipro/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-dnipro/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-dnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-dnipro/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/kyiv-dnipro/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-dnipro/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-dnipro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-dnipro/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-kharkiv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-kharkiv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-kharkiv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-kharkiv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/kyiv-kharkiv/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-kharkiv/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-kharkiv/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-kharkiv/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/kyiv-vinnytsia/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-vinnytsia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-vinnytsia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-vinnytsia/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/kyiv-vinnytsia/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/kyiv-vinnytsia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/kyiv-vinnytsia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/kyiv-vinnytsia/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-bukovel/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-bukovel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-bukovel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-bukovel/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-bukovel/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-bukovel/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-bukovel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-bukovel/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-truskavets/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-truskavets/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-truskavets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-truskavets/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-truskavets/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-truskavets/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-truskavets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-truskavets/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-ivano-frankivsk/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-ivano-frankivsk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-ivano-frankivsk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-ivano-frankivsk/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-ivano-frankivsk/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-ivano-frankivsk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-ivano-frankivsk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-ivano-frankivsk/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-ternopil/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-ternopil/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-ternopil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-ternopil/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-ternopil/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-ternopil/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-ternopil/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-ternopil/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-uzhhorod/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-uzhhorod/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-uzhhorod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-uzhhorod/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-uzhhorod/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-uzhhorod/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-uzhhorod/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-uzhhorod/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/lviv-shehyni/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-shehyni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-shehyni/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-shehyni/"/>
+  </url>
+  <url>
+    <loc>https://lusitaxi.com.ua/ru/lviv-shehyni/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lusitaxi.com.ua/lviv-shehyni/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://lusitaxi.com.ua/ru/lviv-shehyni/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lusitaxi.com.ua/lviv-shehyni/"/>
   </url>
 </urlset>
