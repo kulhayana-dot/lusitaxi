@@ -548,3 +548,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .hero--b .price-card{border-color:var(--w);box-shadow:8px 8px 0 var(--y)}
 .hero--b h1{color:var(--w)}
 .hero--b + .sec--yellow{border-top:0}
+
+.footer__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.footer__langs{opacity:.6;font-size:13px}
+.footer__langs a{color:inherit}

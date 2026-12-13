@@ -40,3 +40,14 @@
       .catch(function () { btn.disabled = false; say(T.err, "is-err"); });
   });
 })();
+
+/* Логотип і посилання «на початок»: шапка липка, тому #top сам не прокручує — крутимо вручну */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest('a[href="#top"]');
+  if (!a) return;
+  e.preventDefault();
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+  var nav = document.querySelector(".nav.is-open, .header.is-open"); if (nav) nav.classList.remove("is-open");
+});
