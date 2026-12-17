@@ -220,3 +220,86 @@ document.addEventListener("click", function (e) {
   if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
   var nav = document.querySelector(".nav.is-open, .header.is-open"); if (nav) nav.classList.remove("is-open");
 });
+
+/* Новорічний настрій: стрічка над шапкою, гірлянда і сніг на чорному першому екрані. Вимикається сама 15 січня. */
+(function () {
+  var now = new Date();
+  var on = (now.getMonth() === 11 && now.getDate() >= 1) || (now.getMonth() === 0 && now.getDate() <= 14);
+  if (!on) return;
+  var ru = document.documentElement.lang === "ru";
+  document.documentElement.classList.add("festive");
+  var header = document.querySelector(".header");
+  if (header) {
+    var bar = document.createElement("div");
+    bar.className = "fest-bar";
+    bar.innerHTML = ru
+      ? "<span aria-hidden=\"true\">❄</span> Едете к родным на праздники? Бронируйте поездку заранее <span aria-hidden=\"true\">❄</span>"
+      : "<span aria-hidden=\"true\">❄</span> Їдете до рідних на свята? Бронюйте поїздку заздалегідь <span aria-hidden=\"true\">❄</span>";
+    header.parentNode.insertBefore(bar, header);
+    var g = document.createElement("div");
+    g.className = "fest-garland"; g.setAttribute("aria-hidden", "true");
+    for (var i = 0; i < 40; i++) { var b = document.createElement("i"); b.style.animationDelay = (i % 4) * 0.4 + "s"; g.appendChild(b); }
+    header.appendChild(g);
+  }
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce) {
+    var s = document.createElement("div");
+    s.className = "fest-snow"; s.setAttribute("aria-hidden", "true");
+    var count = window.innerWidth < 700 ? 10 : 16;
+    for (var j = 0; j < count; j++) {
+      var f = document.createElement("i");
+      var size = 10 + Math.random() * 12;
+      f.style.left = (Math.random() * 96) + "%";
+      f.style.width = f.style.height = size + "px";
+      f.style.opacity = (0.45 + Math.random() * 0.4).toFixed(2);
+      f.style.animationDuration = (14 + Math.random() * 12) + "s";
+      f.style.animationDelay = (-Math.random() * 26) + "s";
+      s.appendChild(f);
+    }
+    document.body.appendChild(s);
+  }
+})();
+
+/* Reviews carousel */
+(function () {
+  var list = document.querySelector(".reviews__list");
+  if (!list) return;
+  var items = list.querySelectorAll(".review");
+  if (items.length < 2) return;
+  var ru = document.documentElement.lang === "ru";
+  var nav = document.createElement("div");
+  nav.className = "rv-nav";
+  nav.innerHTML = '<button type="button" class="rv-prev" aria-label="' + (ru ? "Предыдущий отзыв" : "Попередній відгук") + '">←</button><div class="rv-dots" aria-hidden="true"></div><button type="button" class="rv-next" aria-label="' + (ru ? "Следующий отзыв" : "Наступний відгук") + '">→</button>';
+  list.parentNode.insertBefore(nav, list.nextSibling);
+  var dots = nav.querySelector(".rv-dots");
+  for (var i = 0; i < items.length; i++) dots.appendChild(document.createElement("i"));
+  var prev = nav.querySelector(".rv-prev"), next = nav.querySelector(".rv-next");
+  function step() { return items[0].getBoundingClientRect().width + 14; }
+  function update() {
+    var idx = Math.round(list.scrollLeft / step());
+    var max = list.scrollWidth - list.clientWidth - 2;
+    if (list.scrollLeft >= max) idx = items.length - 1;
+    for (var k = 0; k < dots.children.length; k++) dots.children[k].className = k === idx ? "on" : "";
+    prev.disabled = list.scrollLeft <= 2;
+    next.disabled = list.scrollLeft >= max;
+  }
+  prev.addEventListener("click", function () { list.scrollBy({ left: -step(), behavior: "smooth" }); });
+  next.addEventListener("click", function () { list.scrollBy({ left: step(), behavior: "smooth" }); });
+  list.addEventListener("scroll", function () { window.requestAnimationFrame(update); }, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+})();
+
+/* Festive tree on logo roof */
+(function () {
+  if (!document.documentElement.classList.contains("festive")) return;
+  var svg = '<svg class="fest-tree" viewBox="0 -2 30 34" aria-hidden="true">' +
+    '<path d="M15 1 L18 5 L16.6 5 L21 11 L18.8 11 L24.5 18 L21.8 18 L28 26 L2 26 L8.2 18 L5.5 18 L11.2 11 L9 11 L13.4 5 L12 5Z" fill="#2f8f4a" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>' +
+    '<rect x="13" y="26" width="4" height="4" fill="#6b4423" stroke="#000" stroke-width="1.2"/>' +
+    '<path d="M15 -1 l1 2.2 2.4.2-1.8 1.6.6 2.3-2.2-1.3-2.2 1.3.6-2.3-1.8-1.6 2.4-.2z" fill="#FCED4F" stroke="#000" stroke-width=".8"/>' +
+    '<circle class="ft-b1" cx="12" cy="15" r="1.6" fill="#e23b3b"/><circle class="ft-b2" cx="18" cy="21" r="1.6" fill="#FCED4F" stroke="#000" stroke-width=".5"/>' +
+    '<circle class="ft-b2" cx="16" cy="9" r="1.3" fill="#fff"/><circle class="ft-b1" cx="9" cy="22" r="1.4" fill="#fff"/>' +
+    '</svg>';
+  var logos = document.querySelectorAll(".logo");
+  for (var i = 0; i < logos.length; i++) logos[i].insertAdjacentHTML("afterbegin", svg);
+})();

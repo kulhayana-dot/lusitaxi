@@ -552,3 +552,41 @@ ul,ol{margin:0;padding:0;list-style:none}
 .footer__bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 .footer__langs{opacity:.6;font-size:13px}
 .footer__langs a{color:inherit}
+
+/* ---------- Новорічний настрій (js додає клас .festive до 14 січня) ---------- */
+.fest-bar{background:var(--y);color:var(--b);text-align:center;font-weight:700;font-size:14px;line-height:1.35;padding:8px 16px}
+.fest-bar span{display:inline-block;margin:0 6px}
+.festive .header{position:sticky}
+.fest-garland{position:absolute;left:0;right:0;bottom:-7px;height:14px;display:flex;justify-content:space-between;padding:0 6px;pointer-events:none;overflow:hidden;z-index:2}
+.fest-garland::before{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:#000;border-radius:2px}
+.fest-garland i{position:relative;width:7px;height:10px;margin-top:3px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--y);box-shadow:0 0 8px var(--y);animation:fest-blink 1.6s ease-in-out infinite}
+.fest-garland i:nth-child(2n){background:#fff;box-shadow:0 0 8px rgba(255,255,255,.9)}
+@keyframes fest-blink{0%,100%{opacity:1}50%{opacity:.35}}
+.hero--b,.partner-hero{position:relative}
+.fest-snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:40}
+.fest-snow i{position:absolute;top:-30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23b8d4f0' stroke-width='2.6' stroke-linecap='round'%3E%3Cg id='a'%3E%3Cpath d='M20 3v34M20 9l-4-4M20 9l4-4M20 31l-4 4M20 31l4 4'/%3E%3C/g%3E%3Cuse href='%23a' transform='rotate(60 20 20)'/%3E%3Cuse href='%23a' transform='rotate(120 20 20)'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;animation:fest-fall linear infinite}
+@keyframes fest-fall{0%{transform:translate3d(0,-30px,0) rotate(0)}50%{transform:translate3d(20px,52vh,0) rotate(120deg)}100%{transform:translate3d(-10px,108vh,0) rotate(240deg)}}
+.hero--b > .wrap,.hero--b > *:not(.fest-snow){position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){.fest-garland i{animation:none}}
+
+/* Reviews carousel */
+.reviews__list{display:flex;grid-template-columns:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;margin:0 -20px;padding:4px 20px 14px;list-style:none;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reviews__list::-webkit-scrollbar{display:none}
+.reviews__list .review{flex:0 0 84%;scroll-snap-align:start}
+@media (min-width:700px){.reviews__list{grid-template-columns:none}.reviews__list .review{flex-basis:calc(50% - 7px)}}
+@media (min-width:1024px){.reviews__list{margin:0;padding:4px 0 14px;scroll-padding:0}.reviews__list .review{flex-basis:calc(33.333% - 10px)}}
+.rv-nav{display:flex;align-items:center;gap:10px;margin-top:6px}
+.rv-nav button{width:44px;height:44px;border:2px solid var(--b);border-radius:8px;background:var(--w);font-size:20px;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--b)}
+.rv-nav button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--b)}
+.rv-nav button:disabled{opacity:.35;cursor:default}
+.rv-dots{display:flex;gap:6px;flex:1;flex-wrap:wrap}
+.rv-dots i{width:8px;height:8px;border-radius:50%;background:#d6d6d6;transition:background .2s,width .2s}
+.rv-dots i.on{background:var(--b);width:22px;border-radius:4px}
+
+/* Festive tree on logo roof */
+.festive .logo{position:relative}
+.fest-tree{position:absolute;left:40px;top:-24px;width:30px;height:34px;pointer-events:none;z-index:2}
+.fest-tree .ft-b1{animation:fest-blink 1.8s ease-in-out infinite}
+.fest-tree .ft-b2{animation:fest-blink 1.8s ease-in-out .9s infinite}
+@media (prefers-reduced-motion:reduce){.fest-tree circle{animation:none}}
+@media (max-width:1023px){.fest-tree{left:43px;top:-17px;width:24px;height:27px}}
