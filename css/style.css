@@ -130,7 +130,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 /* історія Люсі */
 .story{display:grid;gap:36px;align-items:center}
 .story__photo{aspect-ratio:4/5;border:2px solid var(--b)}
-.story__photo img{object-position:60% 40%}
+.story__photo{aspect-ratio:997/1500}
+.story__photo img{object-position:center}
 .story__body{margin-top:22px;display:grid;gap:14px;font-size:18px;max-width:34em}
 .sign{margin:22px 0 28px;font-weight:800;display:flex;align-items:center;gap:10px}
 .sign::before{content:"";width:34px;height:3px;background:var(--b)}
@@ -570,13 +571,13 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (prefers-reduced-motion:reduce){.fest-garland i{animation:none}}
 
 /* Reviews carousel */
-.reviews__list{display:flex;grid-template-columns:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;margin:0 -20px;padding:4px 20px 14px;list-style:none;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.reviews__list{display:flex;align-items:flex-start;overflow-y:hidden;overscroll-behavior-x:contain;grid-template-columns:none;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;margin:0 -20px;padding:4px 20px 14px;list-style:none;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .reviews__list::-webkit-scrollbar{display:none}
 .reviews__list .review{flex:0 0 84%;scroll-snap-align:start}
 @media (min-width:700px){.reviews__list{grid-template-columns:none}.reviews__list .review{flex-basis:calc(50% - 7px)}}
 @media (min-width:1024px){.reviews__list{margin:0;padding:4px 0 14px;scroll-padding:0}.reviews__list .review{flex-basis:calc(33.333% - 10px)}}
 .rv-nav{display:flex;align-items:center;gap:10px;margin-top:6px}
-.rv-nav button{width:44px;height:44px;border:2px solid var(--b);border-radius:8px;background:var(--w);font-size:20px;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--b)}
+.rv-nav button{-webkit-appearance:none;appearance:none;color:var(--b);padding:0;display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--b);border-radius:8px;background:var(--w);font-size:20px;font-weight:800;cursor:pointer;box-shadow:3px 3px 0 var(--b)}
 .rv-nav button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--b)}
 .rv-nav button:disabled{opacity:.35;cursor:default}
 .rv-dots{display:flex;gap:6px;flex:1;flex-wrap:wrap}
@@ -590,3 +591,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .fest-tree .ft-b2{animation:fest-blink 1.8s ease-in-out .9s infinite}
 @media (prefers-reduced-motion:reduce){.fest-tree circle{animation:none}}
 @media (max-width:1023px){.fest-tree{left:43px;top:-17px;width:24px;height:27px}}
+.reviews__list .review blockquote{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+.reviews__list .review.is-open blockquote{display:block;-webkit-line-clamp:unset}
+.rv-more{align-self:flex-start;background:none;border:0;padding:0;color:var(--b);font:inherit;font-size:14px;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none}

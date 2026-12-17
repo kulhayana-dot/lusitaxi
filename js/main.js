@@ -193,7 +193,7 @@
 
   /* ---------- Поява блоків ---------- */
   if (!reduce && "IntersectionObserver" in window) {
-    var groups = [".sec__head", ".story__text", ".review", ".reviews__cta", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
+    var groups = [".sec__head", ".story__text", ".reviews__list", ".reviews__cta", ".svc", ".corp__text", ".corp__photo", ".perks li", ".faq details", ".steps li", ".final__in"];
     var io = new IntersectionObserver(function (en) {
       en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("is-in"); io.unobserve(x.target); } });
     }, { rootMargin: "0px 0px -10% 0px" });
@@ -269,11 +269,23 @@ document.addEventListener("click", function (e) {
   var ru = document.documentElement.lang === "ru";
   var nav = document.createElement("div");
   nav.className = "rv-nav";
-  nav.innerHTML = '<button type="button" class="rv-prev" aria-label="' + (ru ? "Предыдущий отзыв" : "Попередній відгук") + '">←</button><div class="rv-dots" aria-hidden="true"></div><button type="button" class="rv-next" aria-label="' + (ru ? "Следующий отзыв" : "Наступний відгук") + '">→</button>';
+  nav.innerHTML = '<button type="button" class="rv-prev" aria-label="' + (ru ? "Предыдущий отзыв" : "Попередній відгук") + '"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\"><path d=\"M15 5l-7 7 7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button><div class="rv-dots" aria-hidden="true"></div><button type="button" class="rv-next" aria-label="' + (ru ? "Следующий отзыв" : "Наступний відгук") + '"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\"><path d=\"M9 5l7 7-7 7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>';
   list.parentNode.insertBefore(nav, list.nextSibling);
   var dots = nav.querySelector(".rv-dots");
   for (var i = 0; i < items.length; i++) dots.appendChild(document.createElement("i"));
   var prev = nav.querySelector(".rv-prev"), next = nav.querySelector(".rv-next");
+  for (var q = 0; q < items.length; q++) (function (card) {
+    var bq = card.querySelector("blockquote");
+    if (!bq || bq.scrollHeight <= bq.clientHeight + 2) return;
+    var more = document.createElement("button");
+    more.type = "button"; more.className = "rv-more";
+    more.textContent = ru ? "Читать полностью" : "Читати повністю";
+    more.addEventListener("click", function () {
+      var open = card.classList.toggle("is-open");
+      more.textContent = open ? (ru ? "Свернуть" : "Згорнути") : (ru ? "Читать полностью" : "Читати повністю");
+    });
+    bq.parentNode.insertBefore(more, bq.nextSibling);
+  })(items[q]);
   function step() { return items[0].getBoundingClientRect().width + 14; }
   function update() {
     var idx = Math.round(list.scrollLeft / step());
