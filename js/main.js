@@ -111,7 +111,15 @@
     var box = form.querySelector(".estimate"); if (!box) return;
     var km = kmBetween(form.elements.from.value, form.elements.to.value);
     var round = (form.querySelector("[name=trip]:checked") || {}).value === (document.documentElement.lang === "ru" ? "Туда и обратно" : "Туди й назад");
-    if (!km) { box.hidden = true; lastEstimate = ""; return; }
+    var fv = form.elements.from.value.trim(), tv = form.elements.to.value.trim();
+    if (!km) {
+      lastEstimate = "";
+      var known = city(fv) && city(tv) && city(fv) === city(tv);
+      if (fv.length > 2 && tv.length > 2 && !known) { box.classList.add("is-unknown"); box.hidden = false; }
+      else { box.classList.remove("is-unknown"); box.hidden = true; }
+      return;
+    }
+    box.classList.remove("is-unknown");
     var sum = round ? km * 2 * PR.roundTrip : km * PR.oneWay;
     var isRu = document.documentElement.lang === "ru";
     var hh = Math.max(1, Math.round(km / 80 * 2) / 2); var hTxt = String(hh).replace(".", ",") + (isRu ? " ч" : " год");
