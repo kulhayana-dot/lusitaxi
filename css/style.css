@@ -654,3 +654,12 @@ ul,ol{margin:0;padding:0;list-style:none}
   .art-hero::before{display:none}
   .hero--b.art-hero > .wrap{padding-top:20px}
 }
+.season{display:grid;grid-template-columns:120px 1fr auto;gap:16px;align-items:center;margin-top:22px;padding:12px;background:var(--y);color:var(--b);border:2px solid var(--w);border-radius:12px;box-shadow:5px 5px 0 var(--w);text-decoration:none;transition:transform .2s var(--ease)}
+.season:hover{transform:translate(-2px,-2px)}
+.season img{width:120px;height:80px;object-fit:cover;object-position:70% 50%;border-radius:8px;display:block}
+.season__t{display:grid;gap:3px}
+.season__t small{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.season__t b{font-size:20px;font-weight:800;line-height:1.2}
+.season__t span{font-size:15px}
+.season em{font-style:normal;font-size:28px;font-weight:800;padding-right:6px}
+@media (max-width:520px){.season{grid-template-columns:88px 1fr;gap:12px}.season img{width:88px;height:70px}.season em{display:none}.season__t b{font-size:17px}}
