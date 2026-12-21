@@ -15,31 +15,31 @@
 ## Напрямки
 - [Таксі Львів — Київ](https://lusitaxi.com.ua/lviv-kyiv/): 540 км  ≈ 21 600 грн
 - [Таксі Київ — Львів](https://lusitaxi.com.ua/kyiv-lviv/): 540 км  ≈ 21 600 грн
-- [Таксі Київ — Одеса](https://lusitaxi.com.ua/kyiv-odesa/): 475 км  ≈ 19 000 грн
-- [Таксі Київ — Дніпро](https://lusitaxi.com.ua/kyiv-dnipro/): 480 км  ≈ 19 200 грн
+- [Таксі Київ — Одеса](https://lusitaxi.com.ua/kyiv-odesa/): 480 км  ≈ 19 200 грн
+- [Таксі Київ — Дніпро](https://lusitaxi.com.ua/kyiv-dnipro/): 495 км  ≈ 19 800 грн
 - [Таксі Київ — Харків](https://lusitaxi.com.ua/kyiv-kharkiv/): 480 км  ≈ 19 200 грн
-- [Таксі Київ — Вінниця](https://lusitaxi.com.ua/kyiv-vinnytsia/): 265 км  ≈ 10 600 грн
-- [Таксі Київ — Буковель](https://lusitaxi.com.ua/kyiv-bukovel/): 660 км  ≈ 26 400 грн
+- [Таксі Київ — Вінниця](https://lusitaxi.com.ua/kyiv-vinnytsia/): 270 км  ≈ 10 800 грн
+- [Таксі Київ — Буковель](https://lusitaxi.com.ua/kyiv-bukovel/): 690 км  ≈ 27 600 грн
 - [Таксі Київ — Житомир](https://lusitaxi.com.ua/kyiv-zhytomyr/): 140 км  ≈ 5 600 грн
-- [Таксі Київ — Черкаси](https://lusitaxi.com.ua/kyiv-cherkasy/): 190 км  ≈ 7 600 грн
-- [Таксі Київ — Чернігів](https://lusitaxi.com.ua/kyiv-chernihiv/): 145 км  ≈ 5 800 грн
+- [Таксі Київ — Черкаси](https://lusitaxi.com.ua/kyiv-cherkasy/): 200 км  ≈ 8 000 грн
+- [Таксі Київ — Чернігів](https://lusitaxi.com.ua/kyiv-chernihiv/): 150 км  ≈ 6 000 грн
 - [Таксі Київ — Полтава](https://lusitaxi.com.ua/kyiv-poltava/): 345 км  ≈ 13 800 грн
 - [Таксі Київ — Рівне](https://lusitaxi.com.ua/kyiv-rivne/): 330 км  ≈ 13 200 грн
-- [Таксі Київ — Умань](https://lusitaxi.com.ua/kyiv-uman/): 210 км  ≈ 8 400 грн
-- [Таксі Київ — Тернопіль](https://lusitaxi.com.ua/kyiv-ternopil/): 420 км  ≈ 16 800 грн
-- [Таксі Львів — Буковель](https://lusitaxi.com.ua/lviv-bukovel/): 250 км  ≈ 10 000 грн
-- [Таксі Львів — Трускавець](https://lusitaxi.com.ua/lviv-truskavets/): 95 км  ≈ 3 800 грн
+- [Таксі Київ — Умань](https://lusitaxi.com.ua/kyiv-uman/): 215 км  ≈ 8 600 грн
+- [Таксі Київ — Тернопіль](https://lusitaxi.com.ua/kyiv-ternopil/): 435 км  ≈ 17 400 грн
+- [Таксі Львів — Буковель](https://lusitaxi.com.ua/lviv-bukovel/): 235 км  ≈ 9 400 грн
+- [Таксі Львів — Трускавець](https://lusitaxi.com.ua/lviv-truskavets/): 85 км  ≈ 3 400 грн
 - [Таксі Львів — Івано-Франківськ](https://lusitaxi.com.ua/lviv-ivano-frankivsk/): 135 км  ≈ 5 400 грн
 - [Таксі Львів — Тернопіль](https://lusitaxi.com.ua/lviv-ternopil/): 130 км  ≈ 5 200 грн
-- [Таксі Львів — Ужгород](https://lusitaxi.com.ua/lviv-uzhhorod/): 265 км  ≈ 10 600 грн
-- [Таксі Львів — Шегині](https://lusitaxi.com.ua/lviv-shehyni/): 80 км  ≈ 3 200 грн
-- [Таксі Одеса — Київ](https://lusitaxi.com.ua/odesa-kyiv/): 475 км  ≈ 19 000 грн
-- [Таксі Дніпро — Київ](https://lusitaxi.com.ua/dnipro-kyiv/): 480 км  ≈ 19 200 грн
-- [Таксі Чернігів — Київ](https://lusitaxi.com.ua/chernihiv-kyiv/): 145 км  ≈ 5 800 грн
-- [Таксі Черкаси — Київ](https://lusitaxi.com.ua/cherkasy-kyiv/): 190 км  ≈ 7 600 грн
+- [Таксі Львів — Ужгород](https://lusitaxi.com.ua/lviv-uzhhorod/): 270 км  ≈ 10 800 грн
+- [Таксі Львів — Шегині](https://lusitaxi.com.ua/lviv-shehyni/): 85 км  ≈ 3 400 грн
+- [Таксі Одеса — Київ](https://lusitaxi.com.ua/odesa-kyiv/): 480 км  ≈ 19 200 грн
+- [Таксі Дніпро — Київ](https://lusitaxi.com.ua/dnipro-kyiv/): 495 км  ≈ 19 800 грн
+- [Таксі Чернігів — Київ](https://lusitaxi.com.ua/chernihiv-kyiv/): 150 км  ≈ 6 000 грн
+- [Таксі Черкаси — Київ](https://lusitaxi.com.ua/cherkasy-kyiv/): 200 км  ≈ 8 000 грн
 - [Таксі Житомир — Київ](https://lusitaxi.com.ua/zhytomyr-kyiv/): 140 км  ≈ 5 600 грн
-- [Таксі Ужгород — Львів](https://lusitaxi.com.ua/uzhhorod-lviv/): 265 км  ≈ 10 600 грн
-- [Таксі Трускавець — Львів](https://lusitaxi.com.ua/truskavets-lviv/): 95 км  ≈ 3 800 грн
+- [Таксі Ужгород — Львів](https://lusitaxi.com.ua/uzhhorod-lviv/): 270 км  ≈ 10 800 грн
+- [Таксі Трускавець — Львів](https://lusitaxi.com.ua/truskavets-lviv/): 85 км  ≈ 3 400 грн
 
 ## Статті
-- [Трансфер на Буковель взимку: з Києва та Львова](https://lusitaxi.com.ua/transfer-bukovel/): Київ → Буковель 660 км, 8–9 год, ≈ 26 400 грн за авто (≈ 6 600 грн з людини вчотирьох); Львів → Буковель 250 км, ≈ 4 год, ≈ 10 000 грн за авто (≈ 2 500 грн з людини). Лижі й сноуборди в авто не вміщаються (прокат на курорті).
+- [Трансфер на Буковель взимку: з Києва та Львова](https://lusitaxi.com.ua/transfer-bukovel/): Київ → Буковель 690 км, 9–10 год, ≈ 27 600 грн за авто (≈ 6 900 грн з людини вчотирьох); Львів → Буковель 235 км, ≈ 4 год, ≈ 9 400 грн за авто (≈ 2 350 грн з людини). Лижі й сноуборди в авто не вміщаються (прокат на курорті).
