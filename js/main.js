@@ -242,8 +242,8 @@ document.addEventListener("click", function (e) {
     bar.className = "fest-bar";
     var promoOn = now < new Date("2026-12-24T00:00:00+02:00");
     bar.innerHTML = promoOn
-      ? (ru ? "🚕 <a href=\"/ru/lviv-kyiv/#akciya\">23 декабря: такси Львов → Киев со скидкой 37% — 13 500 грн за всю машину</a>"
-            : "🚕 <a href=\"/lviv-kyiv/#akciya\">23 грудня: таксі Львів → Київ зі знижкою 37% — 13 500 грн за всю машину</a>")
+      ? (ru ? "🚕 <a href=\"/ru/lviv-kyiv/\">23 декабря: такси Львов → Киев со скидкой 37% — 13 500 грн за всю машину</a>"
+            : "🚕 <a href=\"/lviv-kyiv/\">23 грудня: таксі Львів → Київ зі знижкою 37% — 13 500 грн за всю машину</a>")
       : ru
       ? "<span aria-hidden=\"true\">❄</span> Едете к родным на праздники? Бронируйте поездку заранее <span aria-hidden=\"true\">❄</span>"
       : "<span aria-hidden=\"true\">❄</span> Їдете до рідних на свята? Бронюйте поїздку заздалегідь <span aria-hidden=\"true\">❄</span>";
