@@ -240,7 +240,11 @@ document.addEventListener("click", function (e) {
   if (header) {
     var bar = document.createElement("div");
     bar.className = "fest-bar";
-    bar.innerHTML = ru
+    var promoOn = now < new Date("2026-12-24T00:00:00+02:00");
+    bar.innerHTML = promoOn
+      ? (ru ? "🚕 <a href=\"/ru/lviv-kyiv/#akciya\">23 декабря: такси Львов → Киев со скидкой 37% — 13 500 грн за всю машину</a>"
+            : "🚕 <a href=\"/lviv-kyiv/#akciya\">23 грудня: таксі Львів → Київ зі знижкою 37% — 13 500 грн за всю машину</a>")
+      : ru
       ? "<span aria-hidden=\"true\">❄</span> Едете к родным на праздники? Бронируйте поездку заранее <span aria-hidden=\"true\">❄</span>"
       : "<span aria-hidden=\"true\">❄</span> Їдете до рідних на свята? Бронюйте поїздку заздалегідь <span aria-hidden=\"true\">❄</span>";
     header.parentNode.insertBefore(bar, header);
@@ -322,4 +326,13 @@ document.addEventListener("click", function (e) {
     '</svg>';
   var logos = document.querySelectorAll(".logo");
   for (var i = 0; i < logos.length; i++) logos[i].insertAdjacentHTML("afterbegin", svg);
+})();
+
+/* Акції з датою завершення: ховаємо після data-until */
+(function () {
+  var els = document.querySelectorAll("[data-until]");
+  for (var i = 0; i < els.length; i++) {
+    var u = new Date(els[i].getAttribute("data-until") + "T00:00:00+02:00");
+    if (new Date() >= u) els[i].hidden = true;
+  }
 })();

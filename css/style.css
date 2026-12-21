@@ -603,3 +603,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .reviews__list .review blockquote{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
 .reviews__list .review.is-open blockquote{display:block;-webkit-line-clamp:unset}
 .rv-more{align-self:flex-start;background:none;border:0;padding:0;color:var(--b);font:inherit;font-size:14px;font-weight:800;text-decoration:underline;text-underline-offset:3px;cursor:pointer;-webkit-appearance:none}
+
+/* Promo: акція з датою */
+.promo{background:var(--y);color:var(--b);border:2px solid var(--b);border-radius:6px;padding:14px 16px;margin:16px 0 4px;box-shadow:4px 4px 0 var(--b)}
+.promo[hidden]{display:none}
+.promo__h{font-weight:900;font-size:18px;margin:0 0 6px}
+.promo__p{font-size:15px;line-height:1.45;margin:0 0 12px}
+.promo .btn{width:100%;min-height:48px}
+.fest-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:800}
