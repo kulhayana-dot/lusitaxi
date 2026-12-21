@@ -611,3 +611,46 @@ ul,ol{margin:0;padding:0;list-style:none}
 .promo__p{font-size:15px;line-height:1.45;margin:0 0 12px}
 .promo .btn{width:100%;min-height:48px}
 .fest-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:800}
+/* маршрут: що варто знати */
+.route-about{max-width:860px}
+.route-about h2{margin-bottom:14px}
+.route-about__note{font-size:18px;line-height:1.55;margin-bottom:24px}
+.route-about__note a{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.ptable{width:100%;border-collapse:collapse;border-top:2px solid var(--b);font-size:17px}
+.ptable caption{caption-side:bottom;text-align:left;font-size:14px;opacity:.75;padding-top:12px}
+.ptable th,.ptable td{padding:14px 0;border-bottom:2px solid var(--b);text-align:left;vertical-align:top}
+.ptable th{font-weight:600;padding-right:16px}
+.ptable td{font-weight:800;text-align:right;white-space:nowrap}
+.art-upd{font-size:14px;opacity:.7;margin-top:10px}
+.tscroll{overflow-x:auto}
+.ptable--wide{min-width:620px}
+.ptable--wide th,.ptable--wide td{text-align:left;padding-right:14px}
+.ptable--wide thead th{font-size:14px;font-weight:700;opacity:.75}
+.ptable--wide a{text-decoration:underline;text-underline-offset:3px}
+.art-list{display:grid;gap:12px;font-size:18px;line-height:1.5;padding-left:22px;list-style:disc}
+.sec--dark .route-about__note{color:inherit}
+.sec--dark .estimate__act{display:flex;flex-wrap:wrap;gap:12px}
+.art-h3{font-size:22px;font-weight:800;margin:26px 0 10px}
+.art-h3 a{text-decoration:underline;text-underline-offset:4px}
+.art-cap{font-size:14px;opacity:.75;margin-top:16px;line-height:1.5}
+.art-hero{position:relative;overflow:hidden;min-height:520px;display:flex;align-items:flex-end}
+.art-hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%;z-index:0}
+.art-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.7) 38%,rgba(0,0,0,.15) 70%,rgba(0,0,0,0) 100%),linear-gradient(0deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 45%)}
+.art-hero .wrap{position:relative;z-index:2;width:100%}
+.art-hero h1,.art-hero .lead{max-width:620px}
+@media (max-width:767px){.art-hero{min-height:620px}.art-hero__bg{object-position:72% 50%}.art-hero::before{background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 45%,rgba(0,0,0,.1) 75%)}}
+.hero--b.art-hero > .art-hero__bg{position:absolute;inset:0;z-index:0}
+.hero--b.art-hero > .wrap{position:relative;z-index:2}
+@media (min-width:768px){
+  .hero--b.art-hero{min-height:600px}
+  .hero--b.art-hero > .art-hero__bg{left:30%;width:70%;object-position:88% 50%}
+  .art-hero::before{background:linear-gradient(90deg,#000 0%,#000 30%,rgba(0,0,0,.55) 40%,rgba(0,0,0,0) 55%)}
+  .art-hero h1,.art-hero .lead{max-width:520px}
+}
+@media (min-width:768px) and (max-width:1100px){.art-hero h1{font-size:44px}}
+@media (max-width:767px){
+  .hero--b.art-hero{display:block;min-height:0;padding-top:0}
+  .hero--b.art-hero > .art-hero__bg{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:16/9}
+  .art-hero::before{display:none}
+  .hero--b.art-hero > .wrap{padding-top:20px}
+}
