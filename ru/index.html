@@ -154,25 +154,10 @@
             <a class="btn btn--line" href="https://t.me/+380938425363" target="_blank" rel="noopener" data-track="telegram">Telegram</a>
           </div>
         </div>
-        <label class="f"><span>Телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+380"></label>
-        <fieldset class="f f--radio">
-          <legend>Как с вами связаться</legend>
-          <label><input type="radio" name="contact" value="Звонок" checked><span>Звонок</span></label>
-          <label><input type="radio" name="contact" value="Viber"><span>Viber</span></label>
-          <label><input type="radio" name="contact" value="Telegram"><span>Telegram</span></label>
-        </fieldset>
-        <details class="more">
-          <summary>Дата, пассажиры, имя, пожелания</summary>
-          <div class="more__in"><div class="f-row">
-          <label class="f"><span>Дата и время</span><input name="when" type="datetime-local"></label>
-          <label class="f"><span>Пассажиров</span><select name="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5–8</option></select></label>
-        </div>
-          <label class="f"><span>Ваше имя</span><input name="name" autocomplete="given-name"></label>
-          <label class="f"><span>Комментарий</span><textarea name="comment" rows="2" placeholder="Багаж, детское кресло, животное, остановки…"></textarea></label>
-          </div>
-        </details>
+        <label class="f f--phone"><span>Ваш телефон *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="093 123 45 67"></label>
+        <p class="order__hint">Перезвоним, назовём точную цену и договоримся о деталях.</p>
         <label class="f-hp" aria-hidden="true">Не заполняйте<input name="website" tabindex="-1" autocomplete="off"></label>
-        <button class="btn btn--yellow btn--big order__btn" type="submit">Отправить заявку</button>
+        <button class="btn btn--yellow btn--big order__btn" type="submit">Перезвоните мне</button>
         <p class="order__msg" role="status" aria-live="polite"></p>
         <datalist id="cities"></datalist>
         <p class="order__note">Нажимая кнопку, вы соглашаетесь, что мы свяжемся с вами по поводу поездки.</p>

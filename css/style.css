@@ -663,3 +663,5 @@ ul,ol{margin:0;padding:0;list-style:none}
 .season__t span{font-size:15px}
 .season em{font-style:normal;font-size:28px;font-weight:800;padding-right:6px}
 @media (max-width:520px){.season{grid-template-columns:88px 1fr;gap:12px}.season img{width:88px;height:70px}.season em{display:none}.season__t b{font-size:17px}}
+.order__hint{font-size:14px;opacity:.75;margin:-6px 0 12px;line-height:1.4}
+.f--phone input{font-size:20px;font-weight:700}

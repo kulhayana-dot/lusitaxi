@@ -47,13 +47,13 @@
       need: "Заполните, пожалуйста: откуда, куда и телефон.",
       phone: "Проверьте номер телефона.",
       sending: "Отправляем…",
-      ok: "Спасибо! Заявку получили. Свяжемся с вами в ближайшее время. Если срочно, звоните 093 842 53 63.",
+      ok: "Спасибо! Перезвоним вам в ближайшее время. Если срочно, звоните 093 842 53 63.",
       err: "Не удалось отправить. Позвоните нам: 093 842 53 63 или напишите в Viber/Telegram."
     } : {
       need: "Заповніть, будь ласка: звідки, куди й телефон.",
       phone: "Перевірте номер телефону.",
       sending: "Надсилаємо…",
-      ok: "Дякуємо! Заявку отримали. Зв'яжемося з вами найближчим часом. Якщо терміново, дзвоніть 093 842 53 63.",
+      ok: "Дякуємо! Передзвонимо вам найближчим часом. Якщо терміново, дзвоніть 093 842 53 63.",
       err: "Не вдалося надіслати. Зателефонуйте нам: 093 842 53 63 або напишіть у Viber/Telegram."
     };
     var msg = form.querySelector(".order__msg");
@@ -72,15 +72,15 @@
       if (digits.length < 9 || digits.length > 13) { f.phone.setAttribute("aria-invalid", "true"); say(T.phone, "is-err"); f.phone.focus(); return; }
       if (f.website.value) { say(T.ok, "is-ok"); form.reset(); return; } // бот-спамер
       var data = {
-        from: f.from.value.trim(), to: f.to.value.trim(), when: f.when.value, pax: f.pax.value,
-        name: f.name.value.trim(), phone: f.phone.value.trim(), contact: (form.querySelector("[name=contact]:checked") || {}).value || "",
+        from: f.from.value.trim(), to: f.to.value.trim(), when: (f.when || {}).value || "", pax: (f.pax || {}).value || "",
+        name: ((f.name && f.name.value) || "").trim(), phone: f.phone.value.trim(), contact: (form.querySelector("[name=contact]:checked") || {}).value || "Дзвінок",
         trip: (form.querySelector("[name=trip]:checked") || {}).value || "", estimate: lastEstimate,
-        comment: f.comment.value.trim(), lang: ru ? "ru" : "uk", page: location.href.split("#")[0],
+        comment: ((f.comment && f.comment.value) || "").trim(), lang: ru ? "ru" : "uk", page: location.href.split("#")[0],
         source: (function () { try { return sessionStorage.getItem("lt_src") || ""; } catch (err) { return ""; } })()
       };
       var done = function () {
         say(T.ok, "is-ok"); form.reset(); btn.disabled = false; var eb = form.querySelector(".estimate"); if (eb) eb.hidden = true;
-        window.gtag("event", "generate_lead", { form: "order", route: data.from + " → " + data.to });
+        window.gtag("event", "generate_lead", { form: "order", route: (data.from || "?") + " → " + (data.to || "?") });
         var label = A.ADS_LABELS && A.ADS_LABELS.lead;
         if (A.ADS_ID && label) window.gtag("event", "conversion", { send_to: A.ADS_ID + "/" + label });
       };
